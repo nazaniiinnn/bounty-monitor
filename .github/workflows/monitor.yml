@@ -2,19 +2,17 @@
 name: Norynix Bounty Monitor
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: bounty-monitor
+  group: bounty-monitor-test
   cancel-in-progress: false
 
 jobs:
-  monitor:
+  validate:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,52 +21,40 @@ jobs:
         with:
           ref: main
 
-      - name: Checkout monitor state
-        uses: actions/checkout@v4
-        with:
-          ref: monitor-state
-          path: state
-          persist-credentials: false
-
-      - name: Restore snapshots and history
-        run: |
-          cp -a state/data .
-          cp -a state/history .
-
-      - name: Checkout bounty targets data
-        uses: actions/checkout@v4
-        with:
-          repository: arkadiyt/bounty-targets-data
-          path: bounty-targets-data
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+
+      - name: Validate secrets
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          test -n "$BOT_TOKEN"
+          test -n "$SUPABASE_URL"
+          test -n "$SUPABASE_SECRET_KEY"
+          echo "All required secrets are configured."
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run monitor
+      - name: Validate Python files
+        run: |
+          python -m py_compile \
+            main.py \
+            database.py \
+            save_scope.py \
+            compare_scope.py \
+            notify.py \
+            bot.py
+
+      - name: Test Supabase connection
         env:
-          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-        run: python main.py
-
-      - name: Save updated state
-        if: success()
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          git -C state config user.name "github-actions[bot]"
-          git -C state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rsync -a --delete data/ state/data/
-          rsync -a --delete history/ state/history/
-          git -C state add data history
-          if ! git -C state diff --cached --quiet; then
-            git -C state commit -m "Update monitor state"
-            git -C state -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w 0)" push origin monitor-state
-          fi
+          python -c "from database import get_active_users; print('Supabase connection OK. Active users:', len(get_active_users()))"
