@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+data/
+history/
+
+*.log
+.DS_Store
+
+bounty-targets-data/
+bounty-targets-data/
+bounty-targets-data/
