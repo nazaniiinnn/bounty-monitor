@@ -107537,12 +107537,12 @@
                 "details": {
                     "asset_identifier": "admin-portal.api-xperience.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -107567,12 +107567,12 @@
                 "details": {
                     "asset_identifier": "askpeopleteam.visa.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -107627,12 +107627,12 @@
                 "details": {
                     "asset_identifier": "capability.prod.innovexperiments.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -107657,12 +107657,12 @@
                 "details": {
                     "asset_identifier": "codeofconduct.visa.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "low"
                 }
             },
@@ -107702,12 +107702,12 @@
                 "details": {
                     "asset_identifier": "developer.currencycloud.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "high"
                 }
             },
@@ -107762,12 +107762,12 @@
                 "details": {
                     "asset_identifier": "developers.pismo.io",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -107792,12 +107792,12 @@
                 "details": {
                     "asset_identifier": "dwy.visa.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -107867,12 +107867,12 @@
                 "details": {
                     "asset_identifier": "https://ebc2test.cybersource.com/currencyconversion",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108092,12 +108092,12 @@
                 "details": {
                     "asset_identifier": "https://ebctest.cybersource.com/jobs",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108107,12 +108107,12 @@
                 "details": {
                     "asset_identifier": "https://ebctest.cybersource.com/kms/",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108287,12 +108287,12 @@
                 "details": {
                     "asset_identifier": "https://ebctest.cybersource.com/prefs",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108527,12 +108527,12 @@
                 "details": {
                     "asset_identifier": "https://ebctest.cybersource.com/varm",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108602,12 +108602,12 @@
                 "details": {
                     "asset_identifier": "https://www.currencycloud.com/",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108722,12 +108722,12 @@
                 "details": {
                     "asset_identifier": "myvu.visauniversity.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "low"
                 }
             },
@@ -108737,12 +108737,12 @@
                 "details": {
                     "asset_identifier": "releasor.payworks.com/",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108812,12 +108812,12 @@
                 "details": {
                     "asset_identifier": "sap.api-xperience.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108887,12 +108887,12 @@
                 "details": {
                     "asset_identifier": "vasdemos.visa.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -108902,12 +108902,12 @@
                 "details": {
                     "asset_identifier": "vgov.catalogue.digitalcontrolroom.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "low"
                 }
             },
@@ -109007,12 +109007,12 @@
                 "details": {
                     "asset_identifier": "visainnovationprogram.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "low"
                 }
             },
@@ -109022,12 +109022,12 @@
                 "details": {
                     "asset_identifier": "visaonchainanalytics.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
+                    "availability_requirement": "low",
                     "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "low"
                 }
             },
@@ -109037,12 +109037,12 @@
                 "details": {
                     "asset_identifier": "visasgic.api-xperience.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -109052,12 +109052,12 @@
                 "details": {
                     "asset_identifier": "vwcm.visa.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -109157,12 +109157,12 @@
                 "details": {
                     "asset_identifier": "www.trialpay.com",
                     "asset_type": "URL",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": "not_defined",
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -109652,12 +109652,12 @@
                 "details": {
                     "asset_identifier": "www.visa.com.ru",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": null,
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "medium"
                 }
             },
@@ -110164,12 +110164,12 @@
                 "details": {
                     "asset_identifier": "app.demand.cybersource.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": false,
                     "eligible_for_submission": false,
                     "instruction": "Out of scope.",
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "none"
                 }
             },
@@ -110179,12 +110179,12 @@
                 "details": {
                     "asset_identifier": "images.demand.cybersource.com",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": false,
                     "eligible_for_submission": false,
                     "instruction": "Out of scope.",
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "none"
                 }
             },
@@ -110194,12 +110194,12 @@
                 "details": {
                     "asset_identifier": "info.authorize.net",
                     "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
                     "eligible_for_bounty": false,
                     "eligible_for_submission": false,
                     "instruction": "Out of scope.",
-                    "integrity_requirement": null,
+                    "integrity_requirement": "low",
                     "max_severity": "none"
                 }
             }
@@ -464108,21 +464108,6 @@
                 }
             },
             {
-                "identifier": "Smokescreen Open Source Project",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Smokescreen Open Source Project",
-                    "asset_type": "OTHER",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "https://github.com/stripe/smokescreen\n\nStripe's Smokescreen open source project is in scope but severity is evaluated using Stripe specific threat models based on how it is used internally. Reports would have to demonstrate impact to Stripe's internal usage of Smokescreen as an egress proxy to be considered in scope. Examples would include a domain allowlist bypass and SSRF where an external attacker could impact Stripe's internal usage. DoS vulnerabilities are out of scope.",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "Stripe Apps",
                 "type": "OTHER",
                 "details": {
@@ -464163,21 +464148,6 @@
                     "eligible_for_bounty": true,
                     "eligible_for_submission": true,
                     "instruction": "Create and manage subscriptions, track usage, and issue invoices.\n\nSee Metronome for Stripe's usage-based billing solution. https://docs.stripe.com/billing/usage-based\n\nDocumentation:\n* https://stripe.com/docs/billing\n* https://docs.stripe.com/subscriptions\n* https://docs.stripe.com/invoicing\n\nSample Billing applications:\n* [stripe-samples/subscription-use-cases](https://github.com/stripe-samples/subscription-use-cases): Create subscriptions with fixed prices or usage based billing.\n* [stripe-samples/checkout-single-subscription](https://github.com/stripe-samples/checkout-single-subscription): Learn how to combine Checkout and Billing for fast subscription pages",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Stripe CLI",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Stripe CLI",
-                    "asset_type": "OTHER",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Use the Stripe CLI to build, test, and manage your integration from the command line. Use the Stripe CLI to perform common tasks such as calling an API, testing a webhooks integration, and creating an application.\n\nDocumentation: https://docs.stripe.com/stripe-cli\n\nSee Stripe Projects for further information about a Stripe-developed CLI plugin.",
                     "integrity_requirement": null,
                     "max_severity": "critical"
                 }
@@ -464348,21 +464318,6 @@
                 }
             },
             {
-                "identifier": "Stripe Open Source",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Stripe Open Source",
-                    "asset_type": "OTHER",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Open source projects authored or maintained by Stripe. Only non-archived and non-demo/non-sample projects are in scope. In addition, if a project's README states that the project is not eligible for bug bounty rewards, reports targeting it will be categorized as Informational. Projects forked from upstream sources are not in scope unless the reported functionality is used by Stripe.\n\nBounty eligibility is restricted to supported main branches, active marketplace releases, and the latest published package releases. Missing security controls in starter code such as CSRF middleware, CSP headers, authentication, or rate limiting are out-of-scope. Reports targeting archived, unmaintained, example-only, or experimental repositories are categorized as \nInformational unless direct production impact is demonstrated.\n\nURL: https://github.com/stripe\n\n---\n\nWhen an open source project is used for Stripe internal infrastructure, the threat model and applicability of reports is assessed based on that usage. For example, smokescreen and munkisrv are deployed with assumptions or usage patterns. They are provided as a service to the community but certain compensating security controls may not be expected to be implemented by other infra within Stripe. [Example](https://github.com/stripe/munkisrv/pull/6/changes#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R105)\n\n---\n\n**Connectors**\nPayment connectors like `stripe-commercetools-connect-app` provide support for Payment Elements and Express Checkout Elements. Order state and cart management are implemented on a per-merchant basis and are outside the scope of connectors.\n\nThe connector's security model assumes the Stripe secret key (sk_) is held server-side and not available to client-side code. Reports that require a secret key as a prerequisite to desynchronize state between a cart/payment and the connector will be closed as Informative, since the secret key grants full API access (creating payments, issuing refunds, managing customer data) and any resulting state inconsistency reflects expected key capabilities, not a connector vulnerability.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "Stripe Organizations",
                 "type": "OTHER",
                 "details": {
@@ -464434,6 +464389,21 @@
                     "eligible_for_submission": true,
                     "instruction": "Fraud and risk management\n\nDocs: https://stripe.com/docs/radar",
                     "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "Stripe Retained Developer Tools",
+                "type": "OTHER",
+                "details": {
+                    "asset_identifier": "Stripe Retained Developer Tools",
+                    "asset_type": "OTHER",
+                    "availability_requirement": "not_defined",
+                    "confidentiality_requirement": "not_defined",
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "This target covers only these supported Stripe-maintained packages:\n* link-cli\n* purl\n* Supported MPP implementations, including mpp-rb, mpp-java, and mpp-rs\n* pg-schema-diff\n\nTesting must use researcher-owned accounts, repositories, credentials, databases, and data. Do not test against Stripe internal or third-party production systems.\n\nInclude the affected package and version, the supported security boundary, required configuration or prior access, exact reproduction steps, and concrete observed impact.\n\nFor pg-schema-diff, use a researcher-controlled PostgreSQL environment. Eligibility requires a demonstrated crossing between an unprivileged database role and the privileged migration operator.\n\nReports demonstrating only conditional or local impact may qualify at a lower severity. Hypothetical credential, code-execution, or financial impact without the required complete attack path does not establish that outcome.",
+                    "integrity_requirement": "not_defined",
                     "max_severity": "critical"
                 }
             },
@@ -464554,6 +464524,21 @@
                     "eligible_for_submission": true,
                     "instruction": "",
                     "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "Stripe-supported Connectors",
+                "type": "OTHER",
+                "details": {
+                    "asset_identifier": "Stripe-supported Connectors",
+                    "asset_type": "OTHER",
+                    "availability_requirement": "not_defined",
+                    "confidentiality_requirement": "not_defined",
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "This target covers these supported Stripe-maintained Connector families:\n* Stripe Connector for Adobe Commerce / Magento\n* stripe-commercetools-connect-app\n* stripe-commercetools-checkout-app\n* stripe-commercetools-tax-app\n* stripe-sfcc-b2c-connector\n* stripe-mirakl-connector\n* Supported Stripe connectors for Oracle Opera, Oracle Simphony, Xstore, and Cegid\n\nEligibility is limited to the latest supported or active marketplace release.\n\nTesting must use researcher-owned merchant accounts, stores, credentials, orders, and test-mode payments. Do not access third-party merchant or customer data or cause unauthorized live transactions.\n\nReports must demonstrate a Connector security-boundary violation or concrete supported payment, credential, or protected-data impact. Order/cart behavior requiring prior possession of the merchant’s Stripe secret key is not independently eligible because that key already grants broader API authority. Exposure of that key to a user or process that should not possess it remains eligible.\n\nGeneric application controls, unsupported releases, third-party deployment configuration, and ordinary order/cart management defects without a demonstrated Stripe payment or security impact are not independently eligible.",
+                    "integrity_requirement": "not_defined",
                     "max_severity": "critical"
                 }
             },
@@ -464765,6 +464750,51 @@
                     "eligible_for_bounty": false,
                     "eligible_for_submission": false,
                     "instruction": "Stripe has a project in place to revamp its crawling infrastructure for onboard verification links. Until that work is completed reports related to this feature will be reviewed but closed as informative.",
+                    "integrity_requirement": null,
+                    "max_severity": "none"
+                }
+            },
+            {
+                "identifier": "Smokescreen Open Source Project",
+                "type": "OTHER",
+                "details": {
+                    "asset_identifier": "Smokescreen Open Source Project",
+                    "asset_type": "OTHER",
+                    "availability_requirement": "not_defined",
+                    "confidentiality_requirement": "not_defined",
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": false,
+                    "instruction": "Smokescreen is outside the Stripe public bug bounty program. The general Stripe Open Source target does not provide alternate coverage for this repository.\n\nDo not perform additional testing against Stripe’s internal use or production deployments of Smokescreen.",
+                    "integrity_requirement": "not_defined",
+                    "max_severity": "none"
+                }
+            },
+            {
+                "identifier": "Stripe CLI",
+                "type": "OTHER",
+                "details": {
+                    "asset_identifier": "Stripe CLI",
+                    "asset_type": "OTHER",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": false,
+                    "instruction": "The general Stripe CLI is outside scope.\n\nUse the Stripe Projects target for supported Stripe Projects reports. Use Stripe Retained Developer Tools for the separately listed Link and MPP developer tools.\n\nIf Stripe CLI behavior directly compromises a separately listed Stripe-managed production boundary, submit against that specific production target.",
+                    "integrity_requirement": null,
+                    "max_severity": "none"
+                }
+            },
+            {
+                "identifier": "Stripe Open Source",
+                "type": "OTHER",
+                "details": {
+                    "asset_identifier": "Stripe Open Source",
+                    "asset_type": "OTHER",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": false,
+                    "instruction": "Stripe’s GitHub organization is not generally included in this program.\n\nOnly code targets separately listed on the current Scope page are eligible, including supported Stripe SDKs, Stripe Projects, Stripe Retained Developer Tools, Stripe-supported Connectors, and Munkisrv under its Stripe-specific instructions.\n\nSmokescreen, unlisted repositories, samples, demos, starter applications, documentation-only tools, and experimental or unmaintained repositories are outside scope unless the report  demonstrates direct impact to a separately listed Stripe-managed production boundary.",
                     "integrity_requirement": null,
                     "max_severity": "none"
                 }
@@ -622266,659 +622296,6 @@
         ],
         "out_of_scope": []
     },
-    "gocardless_bbp": {
-        "name": "GoCardless Bug Bounty Program",
-        "url": "https://hackerone.com/gocardless_bbp",
-        "in_scope": [
-            {
-                "identifier": "*.gocardless-cicd.io",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.gocardless-cicd.io",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "none",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Non-production environment for infrastructure services.",
-                    "integrity_requirement": "low",
-                    "max_severity": "medium"
-                }
-            },
-            {
-                "identifier": "*.gocardless-lab.io",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.gocardless-lab.io",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Testing and experimentation environment for internal tools with no live data.",
-                    "integrity_requirement": "none",
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "*.gocardless.dev",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.gocardless.dev",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "none",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Playground area for engineers in an isolated environment",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "*.gocardless.io,*.gocardless-banking.io",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.gocardless.io,*.gocardless-banking.io",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "medium",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Internal infrastructure and tools (e.g., performance dashboards).",
-                    "integrity_requirement": "low",
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "api-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Sandbox version of the Merchant Dashboard API component - used to power the Merchant Dashboard (manage.gocardless) and to provide functionality for customers who wish to integrate their services with ours.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "auth0.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "auth0.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "The auth0 authentication endpoint for `bankaccountdata.gocardless.com` - redirected automatically upon visiting. The criticality is capped at `Medium`, because Auth0 is a third-party service and configurable by us only to an extent. If you have found a vulnerability in Auth0, please report it to them first.",
-                    "integrity_requirement": null,
-                    "max_severity": "medium"
-                }
-            },
-            {
-                "identifier": "bankaccountdata.gocardless.com",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "bankaccountdata.gocardless.com",
-                    "asset_type": "OTHER",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "!Note that this is a production instance, so you must avoid denial of service, data corruption, and any other destructive or disruptive actions. No automated scanning allowed - manual testing only!\nThis is our Bank Account Data dashboard application and Open Banking API endpoint meant for partners and developers who wish to integrate with our Open Banking APIs.\nAll related findings will be considered Low to Medium impact, since the product is now in maintenance-only mode.",
-                    "integrity_requirement": null,
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "connect-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "connect-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Sandbox version of the Merchant Dashboard OpenID authentication component.",
-                    "integrity_requirement": null,
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "docs.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "docs.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Contains only public information, has low business criticality, and has next to no functionality, hence the maximum severity of findings is capped at Low",
-                    "integrity_requirement": null,
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "gc4x-api-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "gc4x-api-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "medium",
-                    "confidentiality_requirement": "medium",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "The API powering the GC4X application - a GC integration with Xero. Users are managed through Merchant Dashboard (manage-sandbox.gocardless.com), but have only 2 user roles, so read_write and admin in MD are both read_write in GC4X. A Xero test account is required for testing, but Xero itself MUST NOT be tested, because it is not related to GC.",
-                    "integrity_requirement": "medium",
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "http://sso-demo.gocardless-staging.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://sso-demo.gocardless-staging.io",
-                    "asset_type": "URL",
-                    "availability_requirement": "none",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "This is a non-production demo app, which does not contain or have access to any production data or services, and hence has no security impact.",
-                    "integrity_requirement": "none",
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "https://github.com/gocardless",
-                "type": "SOURCE_CODE",
-                "details": {
-                    "asset_identifier": "https://github.com/gocardless",
-                    "asset_type": "SOURCE_CODE",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "We require a practical demonstration of exploitability rather than just a code snippet that seems incorrect, because it may be countered by other code operations or integrations.",
-                    "integrity_requirement": "low",
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "https://ob-sandbox.gocardless.io",
-                "type": "API",
-                "details": {
-                    "asset_identifier": "https://ob-sandbox.gocardless.io",
-                    "asset_type": "API",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "This is a sandbox instance for testing the Open Banking (and AIS) flow. Allows to connect to a test institution.",
-                    "integrity_requirement": null,
-                    "max_severity": "medium"
-                }
-            },
-            {
-                "identifier": "manage-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "manage-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "medium",
-                    "confidentiality_requirement": "medium",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Sandbox version of the Merchant Dashboard application's front-end.",
-                    "integrity_requirement": "low",
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "oauth-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "oauth-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "The authentication component for GoCardless for Xero (GC4X).",
-                    "integrity_requirement": "medium",
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "ob.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "ob.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "This is the PRODUCTION endpoint for Account Information Services (AIS) user-facing flow (Bank Account Data (BAcD) and Instant Bank Payments (IBP)). Only gentle manual testing of the workflow can be performed using this instance. No DoS or other destructive testing, no attacks on the infrastructure. Only use sandbox institutions (banks)!",
-                    "integrity_requirement": null,
-                    "max_severity": "medium"
-                }
-            },
-            {
-                "identifier": "pay-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "pay-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Sandbox for the API used to process billing requests, related to the Merchant Dashboard application.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "payer-details-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "payer-details-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "This is our new `payer-details` service that allows Payers to update their bank details. It is part of a workflow that is initiated from the Merchant Dashboard (`manage-sandbox.gocardless.com`) by the Merchant to send the Payer a URL that will take them through the `payer-details` workflow to update their details.",
-                    "integrity_requirement": null,
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "www.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "www.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Our public-facing content, without authenticated access to sensitive information related to merchants or payers.",
-                    "integrity_requirement": "low",
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "xero-sandbox.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "xero-sandbox.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "GoCardless integration with Xero (GC4X). Users and permissions are managed through the Merchant Dashboard application (manage-sandbox.gocardless). ReadOnly users cannot access GC4X; ReadWrite and Admin users have the same level of access on GC4X. A Xero test account is also required to access this application, but Xero itself is out of scope for testing, as it is not related to GC.",
-                    "integrity_requirement": "low",
-                    "max_severity": "medium"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "*.gocardless-staging.io",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.gocardless-staging.io",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Staging environment for GoCardless applications, APIs, and internal tools being developed or supported. Commonly used for testing and development, is identical to the Sandbox environment, in which we prefer the testing to be done.",
-                    "integrity_requirement": "low",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "api-staging.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api-staging.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Staging version of the Dashboard API. Please test the Sandbox deployment instead.",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "api.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Production version of the Merchant Dashboard API component.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "brand.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "brand.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Webflow\". However, if you think there may be issues related to the configuration of the asset that may be under our control, we will consider the report.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "connect.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "connect.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Production version of the Merchant Dashboard OpenID authentication component.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "gc4x-api.gocardless.com",
-                "type": "API",
-                "details": {
-                    "asset_identifier": "gc4x-api.gocardless.com",
-                    "asset_type": "API",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "gocardless-status.com, status.gocardless.com",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "gocardless-status.com, status.gocardless.com",
-                    "asset_type": "OTHER",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Incident.io\".",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "gocardless.atlassian.net",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "gocardless.atlassian.net",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "https://github.com/gocardless/woocommerce-gateway-gocardless",
-                "type": "SOURCE_CODE",
-                "details": {
-                    "asset_identifier": "https://github.com/gocardless/woocommerce-gateway-gocardless",
-                    "asset_type": "SOURCE_CODE",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "learn.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "learn.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"PayTo University\".",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "manage.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "manage.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "\nProduction version of the Merchant Dashboard application.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "oauth-staging.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "oauth-staging.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Staging version of the OAuth API. Please test the Sandbox deployment instead.",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "oauth.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "oauth.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Production version of the authentication component of the GC4X application.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": "medium",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "outgrow.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "outgrow.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Outgrow\".",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "partnerportal.gocardless.com, gocardless.my.site.com",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "partnerportal.gocardless.com, gocardless.my.site.com",
-                    "asset_type": "OTHER",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Salesforce\". However, if you think there may be issues related to the configuration of the asset that may be under our control, we will consider the report.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "pay.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "pay.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "\nProduction version of the API used to process billing requests, related to the Merchant Dashboard application.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "payer-details.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "payer-details.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is the production version of our new `payer-details` service that allows Payers to update their bank details. Please do not test against this resource and use the Sandbox version instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "privacy.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "privacy.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Transcend\".",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "qbo-api.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "qbo-api.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is an API endpoint for a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Quickbooks\".",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "storybook.gocardless.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "storybook.gocardless.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is a third-party application, which is not developed or maintained by us. Please report vulnerabilities related to this asset directly to \"Storybook\". ",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "support.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "support.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This is our Zendesk instance. However, it is not under our control, and vulnerabilities should reported directly to Zendesk. If you think there is an issue that is caused specifically by our implementation of Zendesk that is not present in other instances, do let us know, and we can consider issuing a reward.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "xero-staging.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "xero-staging.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Testing environment for the GoCardless integration with Xero. Frequently used by merchants for testing implementations.\nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "xero.gocardless.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "xero.gocardless.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Production version of the GoCardless integration with Xero. \nPlease test the Sandbox deployment instead.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            }
-        ]
-    },
     "equifax": {
         "name": "Equifax-vdp",
         "url": "https://hackerone.com/equifax",
@@ -633631,44 +633008,6 @@
                     "eligible_for_submission": false,
                     "instruction": "",
                     "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            }
-        ]
-    },
-    "phpbb": {
-        "name": "phpBB",
-        "url": "https://hackerone.com/phpbb",
-        "in_scope": [
-            {
-                "identifier": "https://github.com/phpbb/phpbb",
-                "type": "SOURCE_CODE",
-                "details": {
-                    "asset_identifier": "https://github.com/phpbb/phpbb",
-                    "asset_type": "SOURCE_CODE",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "high",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "The Admin Control Panel allows adminstrators to create custom BBcodes. This feature also allows the use of JavaScript, therefore XSS created by an adminstrator is out of scope.",
-                    "integrity_requirement": "high",
-                    "max_severity": "critical"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "www.phpbb.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "www.phpbb.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "high",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Please limit your reports to the phpBB git repository for now.",
-                    "integrity_requirement": "high",
                     "max_severity": "none"
                 }
             }
@@ -661799,209 +661138,6 @@
             }
         ],
         "out_of_scope": []
-    },
-    "enjin": {
-        "name": "Enjin",
-        "url": "https://hackerone.com/enjin",
-        "in_scope": [
-            {
-                "identifier": "*.enjinusercontent.com",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.enjinusercontent.com",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "This asset is out-of-scope as a third-party service is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "low"
-                }
-            },
-            {
-                "identifier": "Enjin Blockchain",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Enjin Blockchain",
-                    "asset_type": "OTHER",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "The Enjin Blockchain refers to either the Enjin Relaychain or the Enjin Matrixchain. It does not refer to other (community-operated) Matrixchains.\n\nIssues originating from Substrate are notifiable but ineligible for a bounty as Enjin Blockchain will automatically work towards scheduling upgrades from Substrate, which includes new features; bug fixes; and security fixes.",
-                    "integrity_requirement": "high",
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.enjin.mobile.wallet",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "com.enjin.mobile.wallet",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "https://apps.apple.com/us/app/enjin-cryptocurrency-wallet/id1349078375\n\n**Background**\nThe Enjin Wallet is a secure, feature-packed, and convenient blockchain asset wallet built for traders, gamers, and developers.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.enjin.mobile.wallet",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.enjin.mobile.wallet",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "https://play.google.com/store/apps/details?id=com.enjin.mobile.wallet\n\n**Background**\nThe Enjin Wallet is a secure, feature-packed, and convenient blockchain asset wallet built for traders, gamers, and developers.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "nft.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "nft.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "You can also test, for free, on [canary.nft.io](https://canary.nft.io).",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "platform.enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "platform.enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "assets.enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "assets.enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "cdn.enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cdn.enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "cdn.nft.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cdn.nft.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "docs.enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "docs.enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service (ReadMe) is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "enj.in",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "enj.in",
-                    "asset_type": "URL",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": "none",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope as a third-party service (Webflow) is responsible for the running and maintenance of this website.",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "support.enjin.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "support.enjin.io",
-                    "asset_type": "URL",
-                    "availability_requirement": "none",
-                    "confidentiality_requirement": "none",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "This asset is out-of-scope. Testing on this asset is strictly prohibited.",
-                    "integrity_requirement": "none",
-                    "max_severity": "none"
-                }
-            }
-        ]
     },
     "nintendo": {
         "name": "Nintendo",
