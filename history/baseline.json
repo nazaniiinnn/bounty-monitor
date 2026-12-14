@@ -1,0 +1,21 @@
+{
+    "created_at": "2026-12-01T16:35:33.644893+00:00",
+    "platforms": {
+        "bugcrowd_snapshot": {
+            "programs": 296,
+            "file": "bugcrowd_snapshot_20261201_163533.json"
+        },
+        "hackerone_snapshot": {
+            "programs": 448,
+            "file": "hackerone_snapshot_20261201_163533.json"
+        },
+        "intigriti_snapshot": {
+            "programs": 141,
+            "file": "intigriti_snapshot_20261201_163533.json"
+        },
+        "yeswehack_snapshot": {
+            "programs": 51,
+            "file": "yeswehack_snapshot_20261201_163533.json"
+        }
+    }
+}
