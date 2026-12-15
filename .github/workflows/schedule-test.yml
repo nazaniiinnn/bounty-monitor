@@ -3,6 +3,7 @@ name: Schedule Diagnostic
 on:
   schedule:
     - cron: "*/5 * * * *"
+      timezone: "Asia/Tehran"
   workflow_dispatch:
 
 permissions:
