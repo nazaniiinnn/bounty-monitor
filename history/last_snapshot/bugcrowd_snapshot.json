@@ -9890,6 +9890,17 @@
                 }
             },
             {
+                "identifier": "https://*/itsvienna/*",
+                "type": "website",
+                "details": {
+                    "type": "website",
+                    "target": "https://*/itsvienna/*",
+                    "uri": "",
+                    "name": "https://*/itsvienna/*",
+                    "ipAddress": ""
+                }
+            },
+            {
                 "identifier": "https://www.geschichtewiki.wien.gv.at",
                 "type": "website",
                 "details": {
