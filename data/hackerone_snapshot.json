@@ -17210,21 +17210,6 @@
                 }
             },
             {
-                "identifier": "https://www.torkcr.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "https://www.torkcr.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "https://www.torkglobal.com/ae/en",
                 "type": "URL",
                 "details": {
@@ -18191,6 +18176,36 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "https://tena.ph/",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": false,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "none"
+                }
+            },
+            {
+                "identifier": "https://www.torkcr.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "https://www.torkcr.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": false,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "none"
+                }
+            },
+            {
+                "identifier": "www.torkcn.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "www.torkcn.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
