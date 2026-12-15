@@ -4601,6 +4601,294 @@
         ],
         "out_of_scope": []
     },
+    "datacamp_bd22f48d-633e-4b26-bf71-e4778d41b247": {
+        "name": "DataCamp",
+        "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+        "in_scope": [
+            {
+                "identifier": "profiles-api.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "profiles-api.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "app.datacamp.com/certification",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "app.datacamp.com/certification",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "app.datacamp.com/groups",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "app.datacamp.com/groups",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "app.datacamp.com/learn",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "app.datacamp.com/learn",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "assessment-api.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "assessment-api.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "assessment-v2.datacamp.com ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "assessment-v2.datacamp.com ",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "assessment.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "assessment.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "campus.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "campus.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "com.datacamp",
+                "type": "android",
+                "details": {
+                    "type": "android",
+                    "endpoint": "com.datacamp",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+                "type": "ios",
+                "details": {
+                    "type": "ios",
+                    "endpoint": "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "practice.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "practice.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "projects.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "projects.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "www.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "www.datacamp.com/datalab",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.datacamp.com/datalab",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.datacamp.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.datacamp.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            }
+        ],
+        "out_of_scope": [
+            {
+                "identifier": "*.it.datacamp.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.it.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "app.datacamp.com/recruit",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "app.datacamp.com/recruit",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "ast-viewer.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "ast-viewer.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "confluence.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "confluence.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "dccertified.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "dccertified.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "intranet.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "intranet.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "jira.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "jira.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "links.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "links.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "rdocumentation.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "rdocumentation.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "signature.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "signature.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "status.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "status.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "support.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "support.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "talent-jobs-api.datacamp.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "talent-jobs-api.datacamp.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            }
+        ]
+    },
     "demorgen_8bf1f259-cac9-4114-9b84-3b950897b1ec": {
         "name": "De Morgen",
         "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
