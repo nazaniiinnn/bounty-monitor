@@ -9579,718 +9579,6 @@
             }
         ]
     },
-    "coupang_tw": {
-        "name": "Coupang Taiwan",
-        "url": "https://hackerone.com/coupang_tw",
-        "in_scope": [
-            {
-                "identifier": "SUPERAPP (AOS)",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "SUPERAPP (AOS)",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "https://play.google.com/store/apps/details?id=com.coupang.mobile.lightspeed",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "SUPERAPP (IOS)",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "SUPERAPP (IOS)",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "https://apps.apple.com/tw/app/coupang/id1567026344",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "ads-partners.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "ads-partners.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "cart-front-api.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cart-front-api.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "cart.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cart.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "cash.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cash.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "checkout.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "checkout.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "cmapi.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "cmapi.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "dco.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "dco.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "developers.tw.coupangcorp.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "developers.tw.coupangcorp.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "feed-web.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "feed-web.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "fileupload-video.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "fileupload-video.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "fileupload.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "fileupload.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "fintech-aml-kyc-tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "fintech-aml-kyc-tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "go-cms.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "go-cms.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "helpcenter-tw.coupangcorp.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "helpcenter-tw.coupangcorp.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "helpseller.tw.coupangcorp.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "helpseller.tw.coupangcorp.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "id.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "id.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "influencers.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "influencers.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "link.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "link.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "ljc-test.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "ljc-test.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "ljc.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "ljc.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "logs-partners.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "logs-partners.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "loyalty.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "loyalty.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "m.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "m.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "marketplace.tw.coupangcorp.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "marketplace.tw.coupangcorp.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "mauth.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "mauth.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "mc.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "mc.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "member.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "member.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "my.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "my.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "myself.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "myself.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "notification-front-web.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "notification-front-web.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "pages.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "pages.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "partners.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "partners.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "pay.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "pay.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "payment.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "payment.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "promo.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "promo.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "reco.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "reco.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "review.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "review.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "rs-open-api.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "rs-open-api.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "shop.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "shop.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "store-display.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "store-display.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "syndication.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "syndication.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "tw.coupangcorp.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "tw.coupangcorp.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "tw.coupangls.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "tw.coupangls.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "www.tw.coupang.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "www.tw.coupang.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            }
-        ],
-        "out_of_scope": []
-    },
     "live_nation": {
         "name": "Live Nation",
         "url": "https://hackerone.com/live_nation",
@@ -35026,6 +34314,81 @@
                 }
             },
             {
+                "identifier": "Rocket Now (Android)",
+                "type": "GOOGLE_PLAY_APP_ID",
+                "details": {
+                    "asset_identifier": "Rocket Now (Android)",
+                    "asset_type": "GOOGLE_PLAY_APP_ID",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "https://play.google.com/store/apps/details?id=com.cpone.customer",
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "Rocket Now (iOS)",
+                "type": "APPLE_STORE_APP_ID",
+                "details": {
+                    "asset_identifier": "Rocket Now (iOS)",
+                    "asset_type": "APPLE_STORE_APP_ID",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "https://apps.apple.com/us/app/rocket-now-food-delivery/id6739188587",
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "SUPERAPP (AOS)",
+                "type": "GOOGLE_PLAY_APP_ID",
+                "details": {
+                    "asset_identifier": "SUPERAPP (AOS)",
+                    "asset_type": "GOOGLE_PLAY_APP_ID",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "SUPERAPP (IOS)",
+                "type": "APPLE_STORE_APP_ID",
+                "details": {
+                    "asset_identifier": "SUPERAPP (IOS)",
+                    "asset_type": "APPLE_STORE_APP_ID",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "ads-partners.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "ads-partners.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "api.coupangeats.com",
                 "type": "URL",
                 "details": {
@@ -35071,6 +34434,21 @@
                 }
             },
             {
+                "identifier": "cart-front-api.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "cart-front-api.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "cart.coupang.com",
                 "type": "URL",
                 "details": {
@@ -35086,10 +34464,40 @@
                 }
             },
             {
+                "identifier": "cart.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "cart.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "cash.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "cash.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "cash.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "cash.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35161,6 +34569,21 @@
                 }
             },
             {
+                "identifier": "checkout.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "checkout.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "cmapi.coupang.com",
                 "type": "URL",
                 "details": {
@@ -35180,6 +34603,21 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "cmapi.coupang.kr",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "cmapi.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "cmapi.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35221,6 +34659,51 @@
                 }
             },
             {
+                "identifier": "csg-d.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "csg-d.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "csg-m.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "csg-m.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "csg.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "csg.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "csmessenger.coupang.com",
                 "type": "URL",
                 "details": {
@@ -35236,10 +34719,55 @@
                 }
             },
             {
+                "identifier": "customer-web.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "customer-web.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "dco.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "dco.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "dco.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "dco.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "developers.tw.coupangcorp.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "developers.tw.coupangcorp.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35326,10 +34854,115 @@
                 }
             },
             {
+                "identifier": "feed-web.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "feed-web.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "fileupload-video.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "fileupload-video.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "fileupload.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "fileupload.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "fileupload.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "fileupload.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "fintech-aml-kyc-tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "fintech-aml-kyc-tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "go-cms.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "go-cms.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "helpcenter-tw.coupangcorp.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "helpcenter-tw.coupangcorp.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "helpseller.tw.coupangcorp.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "helpseller.tw.coupangcorp.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35356,10 +34989,55 @@
                 }
             },
             {
+                "identifier": "id.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "id.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "img.coupangstreaming.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "img.coupangstreaming.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "influencers.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "influencers.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "link.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "link.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35446,10 +35124,55 @@
                 }
             },
             {
+                "identifier": "ljc-test.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "ljc-test.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "ljc.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "ljc.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "ljc.jp.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "ljc.jp.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "ljc.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "ljc.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35476,10 +35199,40 @@
                 }
             },
             {
+                "identifier": "logs-partners.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "logs-partners.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "loyalty.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "loyalty.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "loyalty.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "loyalty.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35506,6 +35259,66 @@
                 }
             },
             {
+                "identifier": "m.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "m.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "marketplace.tw.coupangcorp.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "marketplace.tw.coupangcorp.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "mauth.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "mauth.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "mauth.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "mauth.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "mc.coupang.com",
                 "type": "URL",
                 "details": {
@@ -35521,10 +35334,55 @@
                 }
             },
             {
+                "identifier": "mc.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "mc.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "media-log.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "media-log.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "member.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "member.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "member.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "member.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35566,10 +35424,55 @@
                 }
             },
             {
+                "identifier": "my.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "my.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "myself.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "myself.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "myself.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "myself.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "notification-front-web.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "notification-front-web.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35611,10 +35514,70 @@
                 }
             },
             {
+                "identifier": "pages.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "pages.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "partners.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "partners.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "pay.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "pay.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "pay.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "pay.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "pay.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "pay.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35656,10 +35619,55 @@
                 }
             },
             {
+                "identifier": "payment.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "payment.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "promo.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "promo.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "reco.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "reco.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "reco.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "reco.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35686,10 +35694,55 @@
                 }
             },
             {
+                "identifier": "review.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "review.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "rnhelpcenter.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "rnhelpcenter.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "rocketpay.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "rocketpay.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "rs-open-api.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "rs-open-api.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35731,6 +35784,36 @@
                 }
             },
             {
+                "identifier": "shop.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "shop.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "store-display.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "store-display.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "subscribe-order.coupang.com",
                 "type": "URL",
                 "details": {
@@ -35761,10 +35844,70 @@
                 }
             },
             {
+                "identifier": "syndication.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "syndication.tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "trip.coupang.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "trip.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "tw.coupang.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "tw.coupangcorp.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "tw.coupangcorp.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "tw.coupangls.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "tw.coupangls.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -35870,6 +36013,36 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "www.coupangplay.com",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "www.rocketnow.co.jp",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "www.rocketnow.co.jp",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "www.tw.coupang.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "www.tw.coupang.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -465180,404 +465353,6 @@
             }
         ],
         "out_of_scope": []
-    },
-    "freshworks": {
-        "name": "Freshworks ",
-        "url": "https://hackerone.com/freshworks",
-        "in_scope": [
-            {
-                "identifier": "Freshcaller-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshcaller-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshcaller iOS app can be downloaded from https://apps.apple.com/us/app/freshcaller/id1424866045\n",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Freshchat-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshchat-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshchat iOS app can be downloaded from \nhttps://apps.apple.com/us/app/freshchat/id1273666080",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Freshdesk-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshdesk-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshdesk iOS app can be downloaded from https://apps.apple.com/us/app/freshdesk/id849713306",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Freshservice-Intune-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshservice-Intune-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshservice Intune iOS app can be downloaded from https://apps.apple.com/us/app/freshservice-for-intune/id6475669802\n",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Freshservice-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshservice-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshservice iOS app can be downloaded from https://apps.apple.com/us/app/freshservice/id891265220",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.freshchat.agent.android",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshchat.agent.android",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshchat Android app can be downloaded from https://play.google.com/store/apps/details?id=com.freshchat.agent.android\n",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.freshdesk.helpdesk",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshdesk.helpdesk",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshdesk Android app can be downloaded from https://play.google.com/store/apps/details?id=com.freshdesk.helpdesk",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.freshservice.helpdesk",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshservice.helpdesk",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshservice Android App can be downloaded from https://play.google.com/store/apps/details?id=com.freshservice.helpdesk",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.freshservice.helpdesk.intune",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshservice.helpdesk.intune",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshservice Intune Android app can be downloaded from https://play.google.com/store/apps/details?id=com.freshservice.helpdesk.intune",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "com.freshworks.freshcaller",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshworks.freshcaller",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshcaller Android app can be downloaded from https://play.google.com/store/apps/details?id=com.freshworks.freshcaller",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshcaller.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshcaller.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Please sign up to create your account and start testing. Read the \"In scope\" items mentioned in the description. Reports received from accounts/domains that you don't own will not be considered eligible for bounty.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshchat.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshchat.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Please sign up to create your account and start testing. Read the \"In scope\" items mentioned in the description. Reports received from accounts/domains that you don't own will not be considered eligible for bounty.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshdesk.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshdesk.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Please sign up to create your account and start testing. Read the \"In scope\" items mentioned in the description. Reports received from accounts/domains that you don't own will not be considered eligible for bounty.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshrelease.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshrelease.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Freshrelease is an agile project management tool bundled with the ITSM solution, Freshservice. It is hosted at yourdomain.freshrelease.com and integrated into Freshservice via an iframe, accessible under yourdomain.freshservice.com → Projects",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshservice.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshservice.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "Please sign up to create your account and start testing. Read the \"In scope\" items mentioned in the description. Reports received from accounts/domains that you don't own will not be considered eligible for bounty.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "yourdomain.myfreshworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.myfreshworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": true,
-                    "eligible_for_submission": true,
-                    "instruction": "As part of our ongoing product revamp, we have decided to remove the CRM Suite of products from the HackerOne program scope.\n\nOut of Scope:\nCRM Suite of Products – https://yourdomain.myfreshworks.com/crm/*\n\nPlease note that the main domain \"https://yourdomain.myfreshworks.com\" remains in scope. Only the /crm/* path has been removed from the HackerOne program scope.\n\nWe request that researchers ensure all security testing is limited to the assets and endpoints currently listed as “In-Scope” in the HackerOne program description.",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "critical"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "Freshsales-iOS-App",
-                "type": "APPLE_STORE_APP_ID",
-                "details": {
-                    "asset_identifier": "Freshsales-iOS-App",
-                    "asset_type": "APPLE_STORE_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Freshsales iOS app can be downloaded from https://apps.apple.com/us/app/freshsales/id1073125057\n",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "Marketplace Apps",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Marketplace Apps",
-                    "asset_type": "OTHER",
-                    "availability_requirement": "not_defined",
-                    "confidentiality_requirement": "not_defined",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "The Marketplace apps are out of scope for the bug bounty program. The domains listed below are provided as examples and may not represent the complete list. Reach out to security@freshworks.com if you have any doubts.\n\nhttps://marketplace-*.freshworks.com\nhttps://marketplace.freshworks.com\nhttps://yourdomain.myfreshworks.com/developer/*\nhttps://*.appgallery-*.freshworks.com\n.. etc",
-                    "integrity_requirement": "not_defined",
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "com.freshdesk.freshsales.mobile",
-                "type": "GOOGLE_PLAY_APP_ID",
-                "details": {
-                    "asset_identifier": "com.freshdesk.freshsales.mobile",
-                    "asset_type": "GOOGLE_PLAY_APP_ID",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Freshsales Android app can be downloaded from https://play.google.com/store/apps/details?id=com.freshdesk.helpdesk",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "freshworks.atlassian.net",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "freshworks.atlassian.net",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "We don't use this Atlassian JIRA instance.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "http://yourdomain.myfreshworks.com/crm/*",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://yourdomain.myfreshworks.com/crm/*",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "Due to a product revamp, the entire Freshworks CRM Suite (Freshsales CRM: https://yourdomain.myfreshworks.com/crm/*) is now out of scope on HackerOne, effective December 9, 2026",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "wchat.freshchat.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "wchat.freshchat.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "www.freshworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "www.freshworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "The domain www.freshworks.com is a static webpage containing no sensitive information.",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshping.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshping.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshstatus.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshstatus.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            },
-            {
-                "identifier": "yourdomain.freshsurvey.io",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "yourdomain.freshsurvey.io",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            }
-        ]
     },
     "judgeme": {
         "name": "Judge.me ",
