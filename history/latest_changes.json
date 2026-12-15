@@ -7,31 +7,7 @@
     "bugcrowd": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": [
-            {
-                "id": "bugcrowd_60_https://bugcrowd.com/engagements/city-of-vienna-mbb-og",
-                "name": "City of Vienna Managed Bug Bounty",
-                "changes": {
-                    "out_of_scope": {
-                        "added": [
-                            {
-                                "identifier": "https://*/itsvienna/*",
-                                "type": "website",
-                                "details": {
-                                    "type": "website",
-                                    "target": "https://*/itsvienna/*",
-                                    "uri": "",
-                                    "name": "https://*/itsvienna/*",
-                                    "ipAddress": ""
-                                }
-                            }
-                        ],
-                        "removed": [],
-                        "modified": []
-                    }
-                }
-            }
-        ]
+        "modified_programs": []
     },
     "intigriti": {
         "added_programs": [],
