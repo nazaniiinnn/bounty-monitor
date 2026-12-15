@@ -110608,6 +110608,21 @@
                 }
             },
             {
+                "identifier": "https://github.com/worldfnd/provekit",
+                "type": "SOURCE_CODE",
+                "details": {
+                    "asset_identifier": "https://github.com/worldfnd/provekit",
+                    "asset_type": "SOURCE_CODE",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "",
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
                 "identifier": "https://play.google.com/store/apps/details?id=com.worldcoin",
                 "type": "GOOGLE_PLAY_APP_ID",
                 "details": {
@@ -232249,6 +232264,21 @@
                 "details": {
                     "asset_identifier": "Axa Remote 2.0",
                     "asset_type": "HARDWARE",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "CIAM",
+                "type": "API",
+                "details": {
+                    "asset_identifier": "CIAM",
+                    "asset_type": "API",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
                     "eligible_for_bounty": false,
@@ -413920,6 +413950,21 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "ai-quest.deere.com",
+                    "asset_type": "URL",
+                    "availability_requirement": "low",
+                    "confidentiality_requirement": "low",
+                    "eligible_for_bounty": false,
+                    "eligible_for_submission": true,
+                    "instruction": null,
+                    "integrity_requirement": "low",
+                    "max_severity": "critical"
+                }
+            },
+            {
+                "identifier": "ai-studio-backend.itm-ai-studio-devl-vpn2.use1.e29.c01.johndeerecloud.com",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "ai-studio-backend.itm-ai-studio-devl-vpn2.use1.e29.c01.johndeerecloud.com",
                     "asset_type": "URL",
                     "availability_requirement": "low",
                     "confidentiality_requirement": "low",
@@ -675971,88 +676016,6 @@
                 }
             }
         ]
-    },
-    "informatica": {
-        "name": "Informatica",
-        "url": "https://hackerone.com/informatica",
-        "in_scope": [
-            {
-                "identifier": "*.informatica.com",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.informatica.com",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "high",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "",
-                    "integrity_requirement": "high",
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "*.informaticacloud.com",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.informaticacloud.com",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "high",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "",
-                    "integrity_requirement": "high",
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Any IP address reasonably attribute to Informatica ",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Any IP address reasonably attribute to Informatica ",
-                    "asset_type": "OTHER",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "medium",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "",
-                    "integrity_requirement": "low",
-                    "max_severity": "high"
-                }
-            },
-            {
-                "identifier": "Any Informatica on-premise software",
-                "type": "DOWNLOADABLE_EXECUTABLES",
-                "details": {
-                    "asset_identifier": "Any Informatica on-premise software",
-                    "asset_type": "DOWNLOADABLE_EXECUTABLES",
-                    "availability_requirement": "high",
-                    "confidentiality_requirement": "high",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "",
-                    "integrity_requirement": "high",
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "Any other domain reasonably attributable to Informatica ",
-                "type": "OTHER",
-                "details": {
-                    "asset_identifier": "Any other domain reasonably attributable to Informatica ",
-                    "asset_type": "OTHER",
-                    "availability_requirement": "low",
-                    "confidentiality_requirement": "low",
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "",
-                    "integrity_requirement": "low",
-                    "max_severity": "medium"
-                }
-            }
-        ],
-        "out_of_scope": []
     },
     "vimeo": {
         "name": "Vimeo",
