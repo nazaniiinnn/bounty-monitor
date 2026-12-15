@@ -645020,6 +645020,21 @@
                     "integrity_requirement": "high",
                     "max_severity": "critical"
                 }
+            },
+            {
+                "identifier": "www.scriptdrop.co",
+                "type": "URL",
+                "details": {
+                    "asset_identifier": "www.scriptdrop.co",
+                    "asset_type": "URL",
+                    "availability_requirement": null,
+                    "confidentiality_requirement": null,
+                    "eligible_for_bounty": true,
+                    "eligible_for_submission": true,
+                    "instruction": "Only issues affecting https://www.scriptdrop.co will be considered in-scope.",
+                    "integrity_requirement": null,
+                    "max_severity": "critical"
+                }
             }
         ],
         "out_of_scope": [
