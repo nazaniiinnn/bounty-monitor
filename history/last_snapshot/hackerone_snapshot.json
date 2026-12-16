@@ -237273,12 +237273,6 @@
         ],
         "out_of_scope": []
     },
-    "godaddy-vdp": {
-        "name": "GoDaddy VDP",
-        "url": "https://hackerone.com/godaddy-vdp",
-        "in_scope": [],
-        "out_of_scope": []
-    },
     "inspectorio": {
         "name": "Inspectorio",
         "url": "https://hackerone.com/inspectorio",
