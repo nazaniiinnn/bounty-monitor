@@ -1,17 +1,7 @@
 {
     "hackerone": {
         "added_programs": [],
-        "removed_programs": [
-            {
-                "id": "godaddy-vdp",
-                "program": {
-                    "name": "GoDaddy VDP",
-                    "url": "https://hackerone.com/godaddy-vdp",
-                    "in_scope": [],
-                    "out_of_scope": []
-                }
-            }
-        ],
+        "removed_programs": [],
         "modified_programs": []
     },
     "bugcrowd": {
