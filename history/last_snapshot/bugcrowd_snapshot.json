@@ -22583,17 +22583,6 @@
                 }
             },
             {
-                "identifier": "https://bugcrowd-*your-own-instance*.cloud.mattermost.com/",
-                "type": "website",
-                "details": {
-                    "type": "website",
-                    "target": "https://bugcrowd-*your-own-instance*.cloud.mattermost.com/",
-                    "uri": "https://bugcrowd-*your-own-instance*.cloud.mattermost.com/",
-                    "name": "https://bugcrowd-*your-own-instance*.cloud.mattermost.com/",
-                    "ipAddress": ""
-                }
-            },
-            {
                 "identifier": "https://github.com/mattermost/mattermost-plugin-jira ",
                 "type": "other",
                 "details": {
