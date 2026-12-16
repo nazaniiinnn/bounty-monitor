@@ -21331,50 +21331,6 @@
                 }
             },
             {
-                "identifier": "https://api-prod.thatconceptstore.com/",
-                "type": "api",
-                "details": {
-                    "type": "api",
-                    "target": "https://api-prod.thatconceptstore.com/",
-                    "uri": "https://api-prod.thatconceptstore.com/",
-                    "name": "https://api-prod.thatconceptstore.com/",
-                    "ipAddress": null
-                }
-            },
-            {
-                "identifier": "https://apps.apple.com/app/id1503045795",
-                "type": "ios",
-                "details": {
-                    "type": "ios",
-                    "target": "https://apps.apple.com/app/id1503045795",
-                    "uri": "https://apps.apple.com/app/id1503045795",
-                    "name": "THAT Concept Store iOS",
-                    "ipAddress": null
-                }
-            },
-            {
-                "identifier": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
-                "type": "android",
-                "details": {
-                    "type": "android",
-                    "target": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
-                    "uri": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
-                    "name": "THAT Concept Store Android",
-                    "ipAddress": null
-                }
-            },
-            {
-                "identifier": "https://thatconceptstore.com",
-                "type": "website",
-                "details": {
-                    "type": "website",
-                    "target": "https://thatconceptstore.com",
-                    "uri": "https://thatconceptstore.com",
-                    "name": "https://thatconceptstore.com",
-                    "ipAddress": null
-                }
-            },
-            {
                 "identifier": "https://www.cb2.ae/en",
                 "type": "website",
                 "details": {

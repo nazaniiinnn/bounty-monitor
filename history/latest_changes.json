@@ -7,7 +7,64 @@
     "bugcrowd": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": []
+        "modified_programs": [
+            {
+                "id": "bugcrowd_150_https://bugcrowd.com/engagements/maffashion",
+                "name": "Majid Al Futtaim Lifestyle",
+                "changes": {
+                    "in_scope": {
+                        "added": [],
+                        "removed": [
+                            {
+                                "identifier": "https://api-prod.thatconceptstore.com/",
+                                "type": "api",
+                                "details": {
+                                    "type": "api",
+                                    "target": "https://api-prod.thatconceptstore.com/",
+                                    "uri": "https://api-prod.thatconceptstore.com/",
+                                    "name": "https://api-prod.thatconceptstore.com/",
+                                    "ipAddress": null
+                                }
+                            },
+                            {
+                                "identifier": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
+                                "type": "android",
+                                "details": {
+                                    "type": "android",
+                                    "target": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
+                                    "uri": "https://play.google.com/store/apps/details?id=com.maf.thatandroid",
+                                    "name": "THAT Concept Store Android",
+                                    "ipAddress": null
+                                }
+                            },
+                            {
+                                "identifier": "https://thatconceptstore.com",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://thatconceptstore.com",
+                                    "uri": "https://thatconceptstore.com",
+                                    "name": "https://thatconceptstore.com",
+                                    "ipAddress": null
+                                }
+                            },
+                            {
+                                "identifier": "https://apps.apple.com/app/id1503045795",
+                                "type": "ios",
+                                "details": {
+                                    "type": "ios",
+                                    "target": "https://apps.apple.com/app/id1503045795",
+                                    "uri": "https://apps.apple.com/app/id1503045795",
+                                    "name": "THAT Concept Store iOS",
+                                    "ipAddress": null
+                                }
+                            }
+                        ],
+                        "modified": []
+                    }
+                }
+            }
+        ]
     },
     "intigriti": {
         "added_programs": [],
