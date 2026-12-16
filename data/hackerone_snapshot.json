@@ -102292,164 +102292,6 @@
         ],
         "out_of_scope": []
     },
-    "vectra_ai_vdp": {
-        "name": "Vectra AI, Inc. (Response)",
-        "url": "https://hackerone.com/vectra_ai_vdp",
-        "in_scope": [
-            {
-                "identifier": "*.vectra-svc.ai",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.vectra-svc.ai",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Vectra domain used for various services, if you have identified something interesting or impactful on this primary domain or on one of the subdomians let us know!",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "*.vectra.ai",
-                "type": "WILDCARD",
-                "details": {
-                    "asset_identifier": "*.vectra.ai",
-                    "asset_type": "WILDCARD",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "Found something interesting or impactful on our primary or subdomains let us know!",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "api.vectranetworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api.vectranetworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "api.vectranetworks.com - blackbox no authentication\n\nThe api.vectranetworks.com (TCP 443) is used for cloud API queries, i.e.VirusTotal summaries of domain names.\n\nCognito brain appliances upload health information to the Vectra cloud using the existing connection to https://api.vectranetworks.com/. This data contains useful information about system health of the brain, sensors, processes, databases, hardware and environment.\n\nThe health information is automatically sanitized and checked against known baselines.  AI health alerts trigger pessimistically and are often triaged without further action from Vectra or our customers.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "https://203074349567.uw2.portal.vectra.ai/api",
-                "type": "API",
-                "details": {
-                    "asset_identifier": "https://203074349567.uw2.portal.vectra.ai/api",
-                    "asset_type": "API",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "metadata.vectranetworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "metadata.vectranetworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "For Vectra customers who have opted-in to sharing detection metadata with Vectra (for the purpose of improving overall detection efficacy), Cognito will connect to metadata.vectranetworks.com to send the detection metadata.\n\nMetadata shared with Vectra over the connection includes anonymized detection and algorithm precursor event details. Personally identifiable information such as IP addresses, internal domain names, usernames, Kerberos services and names, is replaced with a salted hash of that information.\n\nhttps://support.vectra.ai/s/article/KB-VS-1049",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "rp.vectranetworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "rp.vectranetworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "rp.vectranetworks.com - blackbox\n\nUsed only for Brains deployed in IaaS clouds. Used for authentication and verification (integrity check of the file system).",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "update2.vectranetworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "update2.vectranetworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "The update2.vectranetworks.com (TCP 443) is used by the appliance to verify the current version number and, if appropriate, download new versions.",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "vectra.ai",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "vectra.ai",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "vpn.vectranetworks.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "vpn.vectranetworks.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": "vpn.vectranetworks.com - blackbox no auth\n\nThe vpn.vectranetworks.com is used by the appliances to connect back to Vectra when the appliance VPN is enabled. VPN tries to connect both TCP on port 443 and UDP on port 9970. Either can be successful for the VPN to work. ",
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "partners.vectra.ai",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "partners.vectra.ai",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": false,
-                    "instruction": "OUT OF SCOPE",
-                    "integrity_requirement": null,
-                    "max_severity": "none"
-                }
-            }
-        ]
-    },
     "bybit_fintech": {
         "name": "Bybit Fintech Ltd",
         "url": "https://hackerone.com/bybit_fintech",
@@ -245363,21 +245205,6 @@
                 }
             },
             {
-                "identifier": "3ds-amit.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "3ds-amit.staging.cloveronline.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "3ds-mastercard-server.softwareexpress.com.br",
                 "type": "URL",
                 "details": {
@@ -245393,40 +245220,10 @@
                 }
             },
             {
-                "identifier": "3ds-rsa.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "3ds-rsa.staging.cloveronline.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "3dscat.softwareexpress.com.br",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "3dscat.softwareexpress.com.br",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "3dsservice1-colorado-springs.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "3dsservice1-colorado-springs.staging.cloveronline.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -246008,21 +245805,6 @@
                 }
             },
             {
-                "identifier": "accounts-val.cardconnect.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "accounts-val.cardconnect.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "accounts.cardpointe.com",
                 "type": "URL",
                 "details": {
@@ -246057,21 +245839,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "accountsuat.cardconnect.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "accountsval.cardconnect.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "accountsval.cardconnect.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -246263,21 +246030,6 @@
                 }
             },
             {
-                "identifier": "ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "addiko-pindelivery-uat.firstdata.com",
                 "type": "URL",
                 "details": {
@@ -246297,21 +246049,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "addiko-pindelivery.firstdata.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "adida-mountain-view1.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "adida-mountain-view1.staging.cloveronline.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -248543,21 +248280,6 @@
                 }
             },
             {
-                "identifier": "api-payeezy.ns1.fiservapis.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api-payeezy.ns1.fiservapis.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "api-qa-payeezy-use4.ns1.fiservapis.com",
                 "type": "URL",
                 "details": {
@@ -248678,21 +248400,6 @@
                 }
             },
             {
-                "identifier": "api.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "api.gift.solutions",
                 "type": "URL",
                 "details": {
@@ -248727,21 +248434,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "api.securehostedpayments.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "api.staging.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "api.staging.clover.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -248847,126 +248539,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "apidev.test-smsservicesnow.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apidev2.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apidev2.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apidev5.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apidev5.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apidev6.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apidev6.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apidev7.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apidev7.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apistg1.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apistg1.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apistg2.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apistg2.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apistg3.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apistg3.dev.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "apistg6.dev.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "apistg6.dev.clover.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -251052,21 +250624,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "bakerssquarestore.wgiftcard.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "bala.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "bala.staging.cloveronline.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -253253,21 +252810,6 @@
                 }
             },
             {
-                "identifier": "bayarea-007.staging.cloveronline.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "bayarea-007.staging.cloveronline.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "bayatlanticfcu-admin.originate.fiservapps.com",
                 "type": "URL",
                 "details": {
@@ -254258,21 +253800,6 @@
                 }
             },
             {
-                "identifier": "billpay.bmoharris.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "billpay.bmoharris.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "billpay41.secure-banking.com",
                 "type": "URL",
                 "details": {
@@ -254367,21 +253894,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "bin.dev.portaldocliente.fiserv.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "bin.w2case.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "bin.w2case.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -285953,40 +285465,10 @@
                 }
             },
             {
-                "identifier": "http://alldata-uat.clover.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://alldata-uat.clover.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "http://alldata.cashedge.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "http://alldata.cashedge.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "http://alldata.test.deposits.usdigital.bmo.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://alldata.test.deposits.usdigital.bmo.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -287682,21 +287164,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "http://associatedhealthcarecu-dn.financial-net.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "http://at.telecash.shop",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://at.telecash.shop",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -290573,21 +290040,6 @@
                 }
             },
             {
-                "identifier": "http://billpay-pilot.checkfreeweb.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://billpay-pilot.checkfreeweb.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "http://billpay-test.amerantbank.com",
                 "type": "URL",
                 "details": {
@@ -290622,21 +290074,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "http://billpay-ui.bankofamerica.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "http://billpay.1stbankofcolorado.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://billpay.1stbankofcolorado.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -290787,21 +290224,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "http://billpay.dev.fnb-onlinebankingcenter.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "http://billpay.efirstbank.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://billpay.efirstbank.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -291012,21 +290434,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "http://billpay.slfcu.org",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "http://billpay.stage.bmoharris.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "http://billpay.stage.bmoharris.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -359228,40 +358635,10 @@
                 }
             },
             {
-                "identifier": "https://agg-uat.api.fiservapps.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "https://agg-uat.api.fiservapps.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
                 "identifier": "https://aggqa.alldata.cashedge.com",
                 "type": "URL",
                 "details": {
                     "asset_identifier": "https://aggqa.alldata.cashedge.com",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "https://alldataconnect-uat.fiservapps.com",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "https://alldataconnect-uat.fiservapps.com",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
@@ -359352,21 +358729,6 @@
                 "type": "URL",
                 "details": {
                     "asset_identifier": "https://apply-admin.usccu.org",
-                    "asset_type": "URL",
-                    "availability_requirement": null,
-                    "confidentiality_requirement": null,
-                    "eligible_for_bounty": false,
-                    "eligible_for_submission": true,
-                    "instruction": null,
-                    "integrity_requirement": null,
-                    "max_severity": "critical"
-                }
-            },
-            {
-                "identifier": "https://apply.lead.bank",
-                "type": "URL",
-                "details": {
-                    "asset_identifier": "https://apply.lead.bank",
                     "asset_type": "URL",
                     "availability_requirement": null,
                     "confidentiality_requirement": null,
