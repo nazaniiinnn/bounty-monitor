@@ -230,6 +230,94 @@
             }
         ]
     },
+    "allegrobugbounty_badcb3b0-34be-4bd1-9186-7678aa5b5d17": {
+        "name": "Allegro",
+        "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+        "in_scope": [
+            {
+                "identifier": "*.allegro.cz.allegrosandbox.pl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.cz.allegrosandbox.pl",
+                    "description": "Allegro sandbox environment for the Czech Republic.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.allegro.pl.allegrosandbox.pl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.pl.allegrosandbox.pl",
+                    "description": "The main sandbox environment that replicates Allegro production. For more information please visit [developer website](https://developer.allegro.pl/tutorials/basic-information-VL6YelvVKTn#test-environment).",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.allegro.sk.allegrosandbox.pl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.sk.allegrosandbox.pl",
+                    "description": "Allegro sandbox environment for Slovakia.",
+                    "impact": "Tier 2"
+                }
+            }
+        ],
+        "out_of_scope": [
+            {
+                "identifier": "*.allegro.cz",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.cz",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "*.allegro.pl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.pl",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "*.allegro.sk",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegro.sk",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "*.allegrogroup.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.allegrogroup.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "Any production website owned by Allegro not listed in Domains",
+                "type": "other",
+                "details": {
+                    "type": "other",
+                    "endpoint": "Any production website owned by Allegro not listed in Domains",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            }
+        ]
+    },
     "altera_611efbaa-333e-4b7c-a3c0-89665abd3fe3": {
         "name": "Altera",
         "url": "https://www.intigriti.com/programs/altera/altera/detail",
@@ -6602,6 +6690,53 @@
             }
         ]
     },
+    "fing_0bcc2455-bd63-490b-b725-890a93a1c678": {
+        "name": "Fing Bug Bounty Program",
+        "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+        "in_scope": [
+            {
+                "identifier": "service.fing.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "service.fing.com",
+                    "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "app.fing.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "app.fing.com",
+                    "description": "The Fing web application that gives you an overview of all monitored networks",
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "Fing desktop",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "Fing desktop",
+                    "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "www.fing.com*",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "www.fing.com*",
+                    "description": "Always use \"intigriti.me\" address for any web form",
+                    "impact": "No Bounty"
+                }
+            }
+        ],
+        "out_of_scope": []
+    },
     "fluvius_523f9195-ff18-4855-8b31-406b2c87e609": {
         "name": "Fluvius",
         "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail",
@@ -7130,6 +7265,263 @@
                 }
             }
         ]
+    },
+    "heretechnologies_e85b4b33-7785-43b5-a5aa-5bcd226688b4": {
+        "name": "Here Technologies",
+        "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+        "in_scope": [
+            {
+                "identifier": "HERE WeGo iOS",
+                "type": "ios",
+                "details": {
+                    "type": "ios",
+                    "endpoint": "HERE WeGo iOS",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "HERE WeGo Android",
+                "type": "android",
+                "details": {
+                    "type": "android",
+                    "endpoint": "HERE WeGo Android",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "registry.service.api.platform.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "registry.service.api.platform.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.data.api.platform.here.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.data.api.platform.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.metrics.platform.here.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.metrics.platform.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.platform.here.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.platform.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "search.hereapi.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "search.hereapi.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "transit.hereapi.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "transit.hereapi.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "vector.hereapi.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "vector.hereapi.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "mobilitygraph.hereapi.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "mobilitygraph.hereapi.com",
+                    "description": "Including, but not limited to, following applications:\nhttps://predictor.mobilitygraph.hereapi.com/\nhttps://profile.mobilitygraph.hereapi.com/\nhttps://subscription.mobilitygraph.hereapi.com/",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.router.hereapi.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.router.hereapi.com",
+                    "description": "Including, but not limited to, following applications:\nhttps://matrix.router.hereapi.com/\nhttps://subp-als.matrix.router.hereapi.com/v8/matrix\nhttps://transit.router.hereapi.com/\nhttps://intermodal.router.hereapi.com/",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.subp-router.hereapi.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.subp-router.hereapi.com",
+                    "description": "Including, but not limited to, following application:\nhttps://vip-als.subp-router.hereapi.com/",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.hereapi.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.hereapi.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "account.api.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "account.api.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "account.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "account.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "listing.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "listing.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "mapcreator.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "mapcreator.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.scbe.api.here.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.scbe.api.here.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.here.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.here.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "xyz.api.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "xyz.api.here.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "api.naksha.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "api.naksha.here.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "interactive.data.api.platform.here.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "interactive.data.api.platform.here.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "Leaked/Compromised Employee Credentials",
+                "type": "other",
+                "details": {
+                    "type": "other",
+                    "endpoint": "Leaked/Compromised Employee Credentials",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "Leaked Service Credentials",
+                "type": "other",
+                "details": {
+                    "type": "other",
+                    "endpoint": "Leaked Service Credentials",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "All other related services owned by HERE",
+                "type": "other",
+                "details": {
+                    "type": "other",
+                    "endpoint": "All other related services owned by HERE",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            }
+        ],
+        "out_of_scope": []
     },
     "hetlaatstenieuws_5c7a8f79-a23b-4367-a2c6-63a2d48586ee": {
         "name": "Het Laatste Nieuws",
@@ -8912,6 +9304,624 @@
             }
         ],
         "out_of_scope": []
+    },
+    "website_768ad323-335b-4710-9370-6b81925c122f": {
+        "name": "Kinepolis Group",
+        "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+        "in_scope": [
+            {
+                "identifier": "*.klubcinema.fr",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.klubcinema.fr",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "*.megatix.be  ",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.megatix.be  ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "booking.mjrtheatres.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "booking.mjrtheatres.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "extras.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "extras.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "identityserver.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "identityserver.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "kinepolis.megatix.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "kinepolis.megatix.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "luxfilmfestfilms.megatix.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "luxfilmfestfilms.megatix.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "luxfilmfestproducts.megatix.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "luxfilmfestproducts.megatix.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "luxfilmfesttickets.megatix.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "luxfilmfesttickets.megatix.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "movieapi.kinepolis.megatix.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "movieapi.kinepolis.megatix.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.be",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.ch",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.ch",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.es",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.es",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.fr",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.fr",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.lu",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.lu",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "tickets.kinepolis.nl",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "tickets.kinepolis.nl",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "userprofile-ui.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "userprofile-ui.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.be ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.be ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.ch ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.ch ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.com ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.com ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.es ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.es ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.fr ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.fr ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.lu ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.lu ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.nl ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.nl ",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "www.mjrtheatres.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.mjrtheatres.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "business.kinepolis.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "business.kinepolis.be",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "business.kinepolis.lu",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "business.kinepolis.lu",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "business.kinepolis.nl",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "business.kinepolis.nl",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "com.inthepocket.kinepolis",
+                "type": "android",
+                "details": {
+                    "type": "android",
+                    "endpoint": "com.inthepocket.kinepolis",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "extras-acc.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "extras-acc.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "https://movieclub-int.kinepolis.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://movieclub-int.kinepolis.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "https://movienow-int.kinepolis.be/admin",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://movienow-int.kinepolis.be/admin",
+                    "description": "We are planning on using a new way to authenticate our INT/UAT testers, and it's active on this URL. Are there weaknesses on this page?",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "https://shop-acc.kinepolis.be/",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://shop-acc.kinepolis.be/",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "identityserver-acc.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "identityserver-acc.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "kinepolis-studio.be",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "kinepolis-studio.be",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "kinepolis/id368204284",
+                "type": "ios",
+                "details": {
+                    "type": "ios",
+                    "endpoint": "kinepolis/id368204284",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "nz.co.vista.android.movie.mjrtheatres",
+                "type": "android",
+                "details": {
+                    "type": "android",
+                    "endpoint": "nz.co.vista.android.movie.mjrtheatres",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "stage.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "stage.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "userprofile-acc.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "userprofile-acc.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "www.kinepolis.biz",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "www.kinepolis.biz",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.be",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.be",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.ch",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.ch",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.fr",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.fr",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.lu",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.lu",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.kinepolis.nl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.kinepolis.nl",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.landmarkcinemas.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "*.mjrtheatres.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.mjrtheatres.com",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "522089287",
+                "type": "ios",
+                "details": {
+                    "type": "ios",
+                    "endpoint": "522089287",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "egaming.kinepolis.es",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "egaming.kinepolis.es",
+                    "description": null,
+                    "impact": "No Bounty"
+                }
+            }
+        ],
+        "out_of_scope": [
+            {
+                "identifier": "*.cineramabios.nl",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.cineramabios.nl",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "dev.kinepolis.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "dev.kinepolis.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "helpdesk.landmarkcinemas.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "helpdesk.landmarkcinemas.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "jobs.kinepolis.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "jobs.kinepolis.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "l.kinepolis.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "l.kinepolis.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "openx.kinepolis.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "openx.kinepolis.com",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "shop.kinepolis.be ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "shop.kinepolis.be ",
+                    "description": "We'll be limiting testing for our eshop to the testing environment (shop-acc.kinepolis.be) for the time being.",
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "shop.kinepolis.es",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "shop.kinepolis.es",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "shop.kinepolis.fr ",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "shop.kinepolis.fr ",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            },
+            {
+                "identifier": "shop.kinepolis.lu",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "shop.kinepolis.lu",
+                    "description": null,
+                    "impact": "Out of scope"
+                }
+            }
+        ]
     },
     "kiwavdp_b98261a6-2339-4325-b00b-008e24b28e88": {
         "name": "Kiwa Vulnerability Disclosure Program",

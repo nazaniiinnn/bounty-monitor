@@ -6140,18 +6140,18 @@
                 }
             },
             {
-                "identifier": "*.inpli.se",
-                "type": "wildcard",
-                "details": {
-                    "target": "*.inpli.se",
-                    "type": "wildcard"
-                }
-            },
-            {
                 "identifier": "*.telenorinpli.se",
                 "type": "wildcard",
                 "details": {
                     "target": "*.telenorinpli.se",
+                    "type": "wildcard"
+                }
+            },
+            {
+                "identifier": "*.inpli.se",
+                "type": "wildcard",
+                "details": {
+                    "target": "*.inpli.se",
                     "type": "wildcard"
                 }
             },
