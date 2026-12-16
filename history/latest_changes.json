@@ -17,6 +17,116 @@
     "yeswehack": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": []
+        "modified_programs": [
+            {
+                "id": "ezviz-bug-bounty-program",
+                "name": "Ezviz - Bug Bounty Program",
+                "changes": {
+                    "in_scope": {
+                        "added": [
+                            {
+                                "identifier": "https://www.ezviz.com/product/h6c-g1-4k/70921",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/h6c-g1-4k/70921",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/ep4/70199",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/ep4/70199",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/h9c+dual+3kr105/191727",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/h9c+dual+3kr105/191727",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/dl50fvs-plus5085/77729",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/dl50fvs-plus5085/77729",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/dl10/421264",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/dl10/421264",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/dl056068/358645",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/dl056068/358645",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/hg2-600-pro/67950",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/hg2-600-pro/67950",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/hp7-pro/64795",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/hp7-pro/64795",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/ep8-ultra/174442",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/ep8-ultra/174442",
+                                    "type": "hardware"
+                                }
+                            },
+                            {
+                                "identifier": "https://www.ezviz.com/product/hb90-dual-kit/62742",
+                                "type": "hardware",
+                                "details": {
+                                    "target": "https://www.ezviz.com/product/hb90-dual-kit/62742",
+                                    "type": "hardware"
+                                }
+                            }
+                        ],
+                        "removed": [
+                            {
+                                "identifier": "Hardware found on https://www.ezviz.com/category/smart-home",
+                                "type": "other",
+                                "details": {
+                                    "target": "Hardware found on https://www.ezviz.com/category/smart-home",
+                                    "type": "other"
+                                }
+                            },
+                            {
+                                "identifier": "Hardware found on https://www.ezviz.com/category/security-wifi-cameras",
+                                "type": "other",
+                                "details": {
+                                    "target": "Hardware found on https://www.ezviz.com/category/security-wifi-cameras",
+                                    "type": "other"
+                                }
+                            }
+                        ],
+                        "modified": []
+                    }
+                }
+            }
+        ]
     }
 }
