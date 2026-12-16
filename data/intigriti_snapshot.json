@@ -7404,6 +7404,83 @@
         ],
         "out_of_scope": []
     },
+    "hostingersprintprogrampov_d322e3cf-1325-48cf-8aaf-c1d8d945494d": {
+        "name": "Hostinger Sprint Program (POV)",
+        "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+        "in_scope": [
+            {
+                "identifier": "hpanel.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "hpanel.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "builder.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "builder.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "ecommerce.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "ecommerce.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "payments.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "payments.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "reach.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "reach.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "ai-builder.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "ai-builder.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "mail.hostinger.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "mail.hostinger.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            }
+        ],
+        "out_of_scope": []
+    },
     "houseofhrvulnerabilitydisclosureprogram_c7272420-0cef-4366-87d2-278c06591799": {
         "name": "House of HR Vulnerability Disclosure Program",
         "url": "https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail",
