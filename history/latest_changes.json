@@ -1,169 +1,7 @@
 {
     "hackerone": {
         "added_programs": [],
-        "removed_programs": [
-            {
-                "id": "vectra_ai_vdp",
-                "program": {
-                    "name": "Vectra AI, Inc. (Response)",
-                    "url": "https://hackerone.com/vectra_ai_vdp",
-                    "in_scope": [
-                        {
-                            "identifier": "*.vectra-svc.ai",
-                            "type": "WILDCARD",
-                            "details": {
-                                "asset_identifier": "*.vectra-svc.ai",
-                                "asset_type": "WILDCARD",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "Vectra domain used for various services, if you have identified something interesting or impactful on this primary domain or on one of the subdomians let us know!",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "*.vectra.ai",
-                            "type": "WILDCARD",
-                            "details": {
-                                "asset_identifier": "*.vectra.ai",
-                                "asset_type": "WILDCARD",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "Found something interesting or impactful on our primary or subdomains let us know!",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "api.vectranetworks.com",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "api.vectranetworks.com",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "api.vectranetworks.com - blackbox no authentication\n\nThe api.vectranetworks.com (TCP 443) is used for cloud API queries, i.e.VirusTotal summaries of domain names.\n\nCognito brain appliances upload health information to the Vectra cloud using the existing connection to https://api.vectranetworks.com/. This data contains useful information about system health of the brain, sensors, processes, databases, hardware and environment.\n\nThe health information is automatically sanitized and checked against known baselines.  AI health alerts trigger pessimistically and are often triaged without further action from Vectra or our customers.",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "https://203074349567.uw2.portal.vectra.ai/api",
-                            "type": "API",
-                            "details": {
-                                "asset_identifier": "https://203074349567.uw2.portal.vectra.ai/api",
-                                "asset_type": "API",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": null,
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "metadata.vectranetworks.com",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "metadata.vectranetworks.com",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "For Vectra customers who have opted-in to sharing detection metadata with Vectra (for the purpose of improving overall detection efficacy), Cognito will connect to metadata.vectranetworks.com to send the detection metadata.\n\nMetadata shared with Vectra over the connection includes anonymized detection and algorithm precursor event details. Personally identifiable information such as IP addresses, internal domain names, usernames, Kerberos services and names, is replaced with a salted hash of that information.\n\nhttps://support.vectra.ai/s/article/KB-VS-1049",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "rp.vectranetworks.com",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "rp.vectranetworks.com",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "rp.vectranetworks.com - blackbox\n\nUsed only for Brains deployed in IaaS clouds. Used for authentication and verification (integrity check of the file system).",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "update2.vectranetworks.com",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "update2.vectranetworks.com",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "The update2.vectranetworks.com (TCP 443) is used by the appliance to verify the current version number and, if appropriate, download new versions.",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "vectra.ai",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "vectra.ai",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": null,
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        },
-                        {
-                            "identifier": "vpn.vectranetworks.com",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "vpn.vectranetworks.com",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": true,
-                                "instruction": "vpn.vectranetworks.com - blackbox no auth\n\nThe vpn.vectranetworks.com is used by the appliances to connect back to Vectra when the appliance VPN is enabled. VPN tries to connect both TCP on port 443 and UDP on port 9970. Either can be successful for the VPN to work. ",
-                                "integrity_requirement": null,
-                                "max_severity": "critical"
-                            }
-                        }
-                    ],
-                    "out_of_scope": [
-                        {
-                            "identifier": "partners.vectra.ai",
-                            "type": "URL",
-                            "details": {
-                                "asset_identifier": "partners.vectra.ai",
-                                "asset_type": "URL",
-                                "availability_requirement": null,
-                                "confidentiality_requirement": null,
-                                "eligible_for_bounty": false,
-                                "eligible_for_submission": false,
-                                "instruction": "OUT OF SCOPE",
-                                "integrity_requirement": null,
-                                "max_severity": "none"
-                            }
-                        }
-                    ]
-                }
-            }
-        ],
+        "removed_programs": [],
         "modified_programs": [
             {
                 "id": "fiserv",
@@ -173,10 +11,10 @@
                         "added": [],
                         "removed": [
                             {
-                                "identifier": "apidev5.dev.clover.com",
+                                "identifier": "http://cert.gscu.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apidev5.dev.clover.com",
+                                    "asset_identifier": "http://cert.gscu.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -188,10 +26,10 @@
                                 }
                             },
                             {
-                                "identifier": "bin.w2case.com",
+                                "identifier": "cat-pbc-self-service.gift.solutions",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "bin.w2case.com",
+                                    "asset_identifier": "cat-pbc-self-service.gift.solutions",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -203,10 +41,10 @@
                                 }
                             },
                             {
-                                "identifier": "accounts-val.cardconnect.com",
+                                "identifier": "http://cbtcares-corpoint.fiservapps.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "accounts-val.cardconnect.com",
+                                    "asset_identifier": "http://cbtcares-corpoint.fiservapps.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -218,10 +56,10 @@
                                 }
                             },
                             {
-                                "identifier": "apistg1.dev.clover.com",
+                                "identifier": "http://cashintegrity-corpoint.fiservapps.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apistg1.dev.clover.com",
+                                    "asset_identifier": "http://cashintegrity-corpoint.fiservapps.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -233,10 +71,10 @@
                                 }
                             },
                             {
-                                "identifier": "api.clover.com",
+                                "identifier": "http://cert.efcufinancial.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "api.clover.com",
+                                    "asset_identifier": "http://cert.efcufinancial.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -248,10 +86,10 @@
                                 }
                             },
                             {
-                                "identifier": "api.staging.clover.com",
+                                "identifier": "carzspa.staging.cloveronline.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "api.staging.clover.com",
+                                    "asset_identifier": "carzspa.staging.cloveronline.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -263,10 +101,10 @@
                                 }
                             },
                             {
-                                "identifier": "3ds-amit.staging.cloveronline.com",
+                                "identifier": "http://cert.northshorebank.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "3ds-amit.staging.cloveronline.com",
+                                    "asset_identifier": "http://cert.northshorebank.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -278,10 +116,10 @@
                                 }
                             },
                             {
-                                "identifier": "apidev6.dev.clover.com",
+                                "identifier": "http://cert.gogmfcu.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apidev6.dev.clover.com",
+                                    "asset_identifier": "http://cert.gogmfcu.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -293,10 +131,10 @@
                                 }
                             },
                             {
-                                "identifier": "ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com",
+                                "identifier": "caixapagamento.w2case.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com",
+                                    "asset_identifier": "caixapagamento.w2case.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -308,10 +146,10 @@
                                 }
                             },
                             {
-                                "identifier": "apidev2.dev.clover.com",
+                                "identifier": "cashtechiq-corpoint.fiservapps.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apidev2.dev.clover.com",
+                                    "asset_identifier": "cashtechiq-corpoint.fiservapps.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -323,10 +161,10 @@
                                 }
                             },
                             {
-                                "identifier": "bayarea-007.staging.cloveronline.com",
+                                "identifier": "http://cert.firstokfcu.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "bayarea-007.staging.cloveronline.com",
+                                    "asset_identifier": "http://cert.firstokfcu.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -338,10 +176,10 @@
                                 }
                             },
                             {
-                                "identifier": "apidev7.dev.clover.com",
+                                "identifier": "http://cert.1stadvantage.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apidev7.dev.clover.com",
+                                    "asset_identifier": "http://cert.1stadvantage.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -353,10 +191,10 @@
                                 }
                             },
                             {
-                                "identifier": "billpay.bmoharris.com",
+                                "identifier": "https://cashbank.cashedge.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "billpay.bmoharris.com",
+                                    "asset_identifier": "https://cashbank.cashedge.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -368,10 +206,10 @@
                                 }
                             },
                             {
-                                "identifier": "apistg2.dev.clover.com",
+                                "identifier": "http://cert.mocse.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "apistg2.dev.clover.com",
+                                    "asset_identifier": "http://cert.mocse.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -383,10 +221,10 @@
                                 }
                             },
                             {
-                                "identifier": "3dsservice1-colorado-springs.staging.cloveronline.com",
+                                "identifier": "http://bvcreditunion.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "3dsservice1-colorado-springs.staging.cloveronline.com",
+                                    "asset_identifier": "http://bvcreditunion.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -398,10 +236,10 @@
                                 }
                             },
                             {
-                                "identifier": "api-payeezy.ns1.fiservapis.com",
+                                "identifier": "http://cert.cahpcu.org",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "api-payeezy.ns1.fiservapis.com",
+                                    "asset_identifier": "http://cert.cahpcu.org",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -413,10 +251,10 @@
                                 }
                             },
                             {
-                                "identifier": "http://alldata.test.deposits.usdigital.bmo.com",
+                                "identifier": "cat-rownetv5.firstdataclients.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "http://alldata.test.deposits.usdigital.bmo.com",
+                                    "asset_identifier": "cat-rownetv5.firstdataclients.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -428,220 +266,10 @@
                                 }
                             },
                             {
-                                "identifier": "https://apply.lead.bank",
+                                "identifier": "http://cert.securityfirstcu.com",
                                 "type": "URL",
                                 "details": {
-                                    "asset_identifier": "https://apply.lead.bank",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://billpay.efirstbank.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://billpay.efirstbank.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "https://agg-uat.api.fiservapps.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "https://agg-uat.api.fiservapps.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://billpay-pilot.checkfreeweb.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://billpay-pilot.checkfreeweb.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "bala.staging.cloveronline.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "bala.staging.cloveronline.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://billpay.stage.bmoharris.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://billpay.stage.bmoharris.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "adida-mountain-view1.staging.cloveronline.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "adida-mountain-view1.staging.cloveronline.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://alldata-uat.clover.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://alldata-uat.clover.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "apistg3.dev.clover.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "apistg3.dev.clover.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://billpay.1stbankofcolorado.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://billpay.1stbankofcolorado.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "apistg6.dev.clover.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "apistg6.dev.clover.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "accountsval.cardconnect.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "accountsval.cardconnect.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "http://at.telecash.shop",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "http://at.telecash.shop",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "3ds-rsa.staging.cloveronline.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "3ds-rsa.staging.cloveronline.com",
-                                    "asset_type": "URL",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": true,
-                                    "instruction": null,
-                                    "integrity_requirement": null,
-                                    "max_severity": "critical"
-                                }
-                            },
-                            {
-                                "identifier": "https://alldataconnect-uat.fiservapps.com",
-                                "type": "URL",
-                                "details": {
-                                    "asset_identifier": "https://alldataconnect-uat.fiservapps.com",
+                                    "asset_identifier": "http://cert.securityfirstcu.com",
                                     "asset_type": "URL",
                                     "availability_requirement": null,
                                     "confidentiality_requirement": null,
@@ -665,433 +293,202 @@
         "modified_programs": []
     },
     "intigriti": {
-        "added_programs": [],
-        "removed_programs": [
+        "added_programs": [
             {
-                "id": "uzleuven_2cf03670-6a2d-4ac7-8b1e-2e0d84338204",
+                "id": "wpenginebugbounty_afc4415d-c004-4cf8-9a12-e0f18cde6db5",
                 "program": {
-                    "name": "UZ Leuven",
-                    "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
+                    "name": "WP Engine Bug Bounty",
+                    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
                     "in_scope": [
                         {
-                            "identifier": "autodiscover.uzleuven.be",
+                            "identifier": "https://app.getflywheel.com",
                             "type": "url",
                             "details": {
                                 "type": "url",
-                                "endpoint": "autodiscover.uzleuven.be",
+                                "endpoint": "https://app.getflywheel.com",
+                                "description": "This is the primary site for researchers to register and test both the Flywheel App as well as the Flywheel Platform. We will not provide credentials or bypass verification controls (i.e, a researcher will need to either provide a valid phone number or credit card to have a live site), but a researcher may register a demo site that matches the platform's functionality without verification. **Please use your Intigriti credentials to register.** Please note that any issues regarding an individual WordPress installation on the Flywheel platform, outside of plugins owned by WP Engine/Flywheel, will be considered out of scope as we do not monitor or manage customer content. We are, however, very interested in issues that may compromise customer isolation on the platform or cause data to be leaked from either a host or an unrelated customer site.",
+                                "impact": "Tier 1"
+                            }
+                        },
+                        {
+                            "identifier": "https://getflywheel.com",
+                            "type": "url",
+                            "details": {
+                                "type": "url",
+                                "endpoint": "https://getflywheel.com",
+                                "description": "This site is the landing page for Flywheel-branded services. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and chat functionality are out-of-scope - specifically, the Sales Questions functionality or https://getflywheel.com/schedule-a-demo/. No testing should be done against these targets or any 3rd party services. Please do not contact our Support or Sales teams as part of your testing.",
+                                "impact": "Tier 1"
+                            }
+                        },
+                        {
+                            "identifier": "https://my.wpengine.com",
+                            "type": "url",
+                            "details": {
+                                "type": "url",
+                                "endpoint": "https://my.wpengine.com",
+                                "description": "The User Portal for WP Engine. Customers manage their WordPress sites, addons, and billing details through this portal. **No credentials will be provided**. Researchers are free to test functionally that requires authentication with their own accounts. Please note: no reimbursements will be made for money spent to access this part of the application.\n\nResearchers may sign up for a free trial of our Headless Platform which provides full access to the User Portal and WP Engine platform for testing.  The trial signup page can be found at https://wpengine.com/headless-wordpress/ .  Please use your Intigriti researcher email address when signing up.",
+                                "impact": "Tier 1"
+                            }
+                        },
+                        {
+                            "identifier": "https://payments.wpengine.com",
+                            "type": "url",
+                            "details": {
+                                "type": "url",
+                                "endpoint": "https://payments.wpengine.com",
                                 "description": null,
                                 "impact": "Tier 1"
                             }
                         },
                         {
-                            "identifier": "ecrf.uzleuven.be",
+                            "identifier": "https://wpengine.com",
                             "type": "url",
                             "details": {
                                 "type": "url",
-                                "endpoint": "ecrf.uzleuven.be",
-                                "description": null,
+                                "endpoint": "https://wpengine.com",
+                                "description": "This the landing page for the main WP Engine website. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and Live Chat are out-of-scope - specifically, the Sales Questions functionality and https://wpengine.com/contact/. No testing should be done against these targets or any 3rd party services.\n\n**Please Note:** All customer sites on subdomains of wpengine.com, unless explicitly listed as in scope, are out of scope.",
                                 "impact": "Tier 1"
                             }
                         },
                         {
-                            "identifier": "extranet-asa.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "extranet-asa.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "extranet.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "extranet.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "liquidfiles.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "liquidfiles.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "mx1.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "mx1.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "mx2.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "mx2.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "pcrstudioruzb.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "pcrstudioruzb.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "prddsplunkhf.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "prddsplunkhf.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "sts.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "sts.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "www.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "www.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 1"
-                            }
-                        },
-                        {
-                            "identifier": "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
-                            "type": "iprange",
-                            "details": {
-                                "type": "iprange",
-                                "endpoint": "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
-                                "description": "These are the ip's used by our reverse proxy.\nThe Host header will determine the bounty tier.\nIf a report is submitted where the Host header is not used we will default to Tier 2.",
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "wp5-truststroke.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "wp5-truststroke.uzleuven.be",
-                                "description": "* access to /api/ should only work from BE or NL ip's\n* access to other paths or / should not work",
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "cardsonline.azdiest.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "cardsonline.azdiest.be",
-                                "description": "This webapp should return a http 403 error due to ip whitelisting.",
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "liquidfilestest.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "liquidfilestest.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "random.uzleuven.be/random/",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "random.uzleuven.be/random/",
-                                "description": null,
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "teststs.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "teststs.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "w1.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "w1.uzleuven.be",
-                                "description": null,
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "cardsonlinetst.azdiest.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "cardsonlinetst.azdiest.be",
-                                "description": "This webapp should return a http 403 error due to ip whitelisting.",
-                                "impact": "Tier 3"
-                            }
-                        },
-                        {
-                            "identifier": "*.kwsdose.be",
+                            "identifier": "*. advancedcustomfields.com",
                             "type": "wildcard",
                             "details": {
                                 "type": "wildcard",
-                                "endpoint": "*.kwsdose.be",
+                                "endpoint": "*. advancedcustomfields.com",
+                                "description": null,
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*. bettersearchreplace.com",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*. bettersearchreplace.com",
+                                "description": null,
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.deliciousbrains.com",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.deliciousbrains.com",
+                                "description": null,
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.localwp.com",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.localwp.com",
+                                "description": "Local is the #1 local WordPress development tool.",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.nitropack.io",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.nitropack.io",
+                                "description": "With NitroPack, you get everything you need for a fast website, in one place. Features like caching, image optimization, and a CDN are ready to go out of the box.",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.studiopress.com",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.studiopress.com",
+                                "description": "The studiopress.com, demo.studiopress.com, and my.studiopress.com sites are public facing marketing and WordPress theme e-commerce sites. **No credentials will be provided.** Researchers are free to test functionally that requires authentication with their own accounts.",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.wpengine.io",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.wpengine.io",
+                                "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "*.wpesvc.net",
+                            "type": "wildcard",
+                            "details": {
+                                "type": "wildcard",
+                                "endpoint": "*.wpesvc.net",
+                                "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "WP Engine-developed WordPress Plugins and Themes",
+                            "type": "other",
+                            "details": {
+                                "type": "other",
+                                "endpoint": "WP Engine-developed WordPress Plugins and Themes",
+                                "description": "We accept any reports of vulnerabilities in plugins or themes managed or developed by WP Engine, with the exception of any application-level vulnerabilities in the Out of Scope section below.  These free versions closely mirror their paid counterparts, so any vulnerabilities discovered should be applicable to both the paid or free plugins.\n\nWe also accept reports for the following plugins:\nAdvanced Custom Fields\nBetter Search Replace \nWP Migrate\nWP Offload Media for Amazon S3, DigitalOcean Spaces, and Google Cloud Storage\nWP Offload SES",
+                                "impact": "Tier 2"
+                            }
+                        },
+                        {
+                            "identifier": "https://makeshift.film",
+                            "type": "url",
+                            "details": {
+                                "type": "url",
+                                "endpoint": "https://makeshift.film",
                                 "description": null,
                                 "impact": "Tier 3"
                             }
                         },
                         {
-                            "identifier": "*.playuzleuven.be",
-                            "type": "wildcard",
+                            "identifier": "https://studiopress.blog",
+                            "type": "url",
                             "details": {
-                                "type": "wildcard",
-                                "endpoint": "*.playuzleuven.be",
+                                "type": "url",
+                                "endpoint": "https://studiopress.blog",
                                 "description": null,
                                 "impact": "Tier 3"
                             }
                         },
                         {
-                            "identifier": "*.uzleuven.*",
-                            "type": "wildcard",
+                            "identifier": "https://torquemag.io",
+                            "type": "url",
                             "details": {
-                                "type": "wildcard",
-                                "endpoint": "*.uzleuven.*",
-                                "description": "#### *.uzleuven.be (tier 3) only applies to everything that hasn't been listed in the scope.",
+                                "type": "url",
+                                "endpoint": "https://torquemag.io",
+                                "description": null,
                                 "impact": "Tier 3"
                             }
                         },
                         {
-                            "identifier": "*.contactallerg(y|ie).uzleuven.be",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "*.contactallerg(y|ie).uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "*.mir.uzleuven.be",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "*.mir.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "*dev.uzleuven.be",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "*dev.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "*idp*.uzleuven.be",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "*idp*.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "*stag*.uzleuven.be",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "*stag*.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "files.uzleuven.be",
+                            "identifier": "https://velocitize.com",
                             "type": "url",
                             "details": {
                                 "type": "url",
-                                "endpoint": "files.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "kumulus.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "kumulus.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "mijnacc.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "mijnacc.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "mirc.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "mirc.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "prddnighting01.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "prddnighting01.uzleuven.be",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "w1.uzleuven.be/random",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "w1.uzleuven.be/random",
-                                "description": null,
-                                "impact": "No Bounty"
-                            }
-                        },
-                        {
-                            "identifier": "ziekenhuisschool.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "ziekenhuisschool.be",
-                                "description": null,
+                                "endpoint": "https://velocitize.com",
+                                "description": "This domain is deprecated and bounties are no longer paid.",
                                 "impact": "No Bounty"
                             }
                         }
                     ],
                     "out_of_scope": [
                         {
-                            "identifier": "boekentoy.uzleuven.be",
+                            "identifier": "marketing.nitropack.io",
                             "type": "url",
                             "details": {
                                 "type": "url",
-                                "endpoint": "boekentoy.uzleuven.be",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "uz-laboboeken.web.app",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "uz-laboboeken.web.app",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "laboboeken.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "laboboeken.uzleuven.be",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "boekentoy.firebaseio.com",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "boekentoy.firebaseio.com",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "uz-laboboeken.firebaseio.com",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "uz-laboboeken.firebaseio.com",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "jobs.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "jobs.uzleuven.be",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "uzleuven.atlassian.net",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "uzleuven.atlassian.net",
-                                "description": null,
-                                "impact": "Out of scope"
-                            }
-                        },
-                        {
-                            "identifier": "vacatures.uzleuven.be",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "vacatures.uzleuven.be",
-                                "description": null,
+                                "endpoint": "marketing.nitropack.io",
+                                "description": "This asset is hosted at a third-party vendor and is not eligible for bounties.",
                                 "impact": "Out of scope"
                             }
                         }
@@ -1099,6 +496,7 @@
                 }
             }
         ],
+        "removed_programs": [],
         "modified_programs": []
     },
     "yeswehack": {
