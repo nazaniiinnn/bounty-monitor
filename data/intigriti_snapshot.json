@@ -8836,624 +8836,6 @@
         ],
         "out_of_scope": []
     },
-    "website_768ad323-335b-4710-9370-6b81925c122f": {
-        "name": "Kinepolis Group",
-        "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-        "in_scope": [
-            {
-                "identifier": "*.klubcinema.fr",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.klubcinema.fr",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "*.megatix.be  ",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.megatix.be  ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "booking.mjrtheatres.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "booking.mjrtheatres.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "extras.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "extras.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "identityserver.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "identityserver.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "kinepolis.megatix.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "kinepolis.megatix.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "luxfilmfestfilms.megatix.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "luxfilmfestfilms.megatix.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "luxfilmfestproducts.megatix.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "luxfilmfestproducts.megatix.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "luxfilmfesttickets.megatix.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "luxfilmfesttickets.megatix.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "movieapi.kinepolis.megatix.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "movieapi.kinepolis.megatix.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.be",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.ch",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.ch",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.es",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.es",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.fr",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.fr",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.lu",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.lu",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "tickets.kinepolis.nl",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "tickets.kinepolis.nl",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "userprofile-ui.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "userprofile-ui.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.be ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.be ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.ch ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.ch ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.com ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.com ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.es ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.es ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.fr ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.fr ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.lu ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.lu ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.nl ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.nl ",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "www.mjrtheatres.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.mjrtheatres.com",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
-                "identifier": "business.kinepolis.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "business.kinepolis.be",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "business.kinepolis.lu",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "business.kinepolis.lu",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "business.kinepolis.nl",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "business.kinepolis.nl",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "com.inthepocket.kinepolis",
-                "type": "android",
-                "details": {
-                    "type": "android",
-                    "endpoint": "com.inthepocket.kinepolis",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "extras-acc.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "extras-acc.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "https://movieclub-int.kinepolis.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "https://movieclub-int.kinepolis.com",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "https://movienow-int.kinepolis.be/admin",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "https://movienow-int.kinepolis.be/admin",
-                    "description": "We are planning on using a new way to authenticate our INT/UAT testers, and it's active on this URL. Are there weaknesses on this page?",
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "https://shop-acc.kinepolis.be/",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "https://shop-acc.kinepolis.be/",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "identityserver-acc.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "identityserver-acc.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "kinepolis-studio.be",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "kinepolis-studio.be",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "kinepolis/id368204284",
-                "type": "ios",
-                "details": {
-                    "type": "ios",
-                    "endpoint": "kinepolis/id368204284",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "nz.co.vista.android.movie.mjrtheatres",
-                "type": "android",
-                "details": {
-                    "type": "android",
-                    "endpoint": "nz.co.vista.android.movie.mjrtheatres",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "stage.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "stage.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "userprofile-acc.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "userprofile-acc.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "www.kinepolis.biz",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "www.kinepolis.biz",
-                    "description": null,
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.be",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.be",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.ch",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.ch",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.com",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.com",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.fr",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.fr",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.lu",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.lu",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.kinepolis.nl",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.kinepolis.nl",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.landmarkcinemas.com",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "*.mjrtheatres.com",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.mjrtheatres.com",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "522089287",
-                "type": "ios",
-                "details": {
-                    "type": "ios",
-                    "endpoint": "522089287",
-                    "description": null,
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "egaming.kinepolis.es",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "egaming.kinepolis.es",
-                    "description": null,
-                    "impact": "No Bounty"
-                }
-            }
-        ],
-        "out_of_scope": [
-            {
-                "identifier": "*.cineramabios.nl",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "*.cineramabios.nl",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "dev.kinepolis.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "dev.kinepolis.com",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "helpdesk.landmarkcinemas.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "helpdesk.landmarkcinemas.com",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "jobs.kinepolis.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "jobs.kinepolis.com",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "l.kinepolis.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "l.kinepolis.com",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "openx.kinepolis.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "openx.kinepolis.com",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "shop.kinepolis.be ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "shop.kinepolis.be ",
-                    "description": "We'll be limiting testing for our eshop to the testing environment (shop-acc.kinepolis.be) for the time being.",
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "shop.kinepolis.es",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "shop.kinepolis.es",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "shop.kinepolis.fr ",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "shop.kinepolis.fr ",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            },
-            {
-                "identifier": "shop.kinepolis.lu",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "shop.kinepolis.lu",
-                    "description": null,
-                    "impact": "Out of scope"
-                }
-            }
-        ]
-    },
     "kiwavdp_b98261a6-2339-4325-b00b-008e24b28e88": {
         "name": "Kiwa Vulnerability Disclosure Program",
         "url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
@@ -22387,6 +21769,204 @@
                     "type": "other",
                     "endpoint": "Third-party systems or domains referencing Voi",
                     "description": "Before testing or reporting a vulnerability, confirm that the target asset is owned or managed by Voi. When in doubt, we strongly encourage you to verify the asset's ownership through the program team to avoid unintentional testing of third-party systems.",
+                    "impact": "Out of scope"
+                }
+            }
+        ]
+    },
+    "wpenginebugbounty_afc4415d-c004-4cf8-9a12-e0f18cde6db5": {
+        "name": "WP Engine Bug Bounty",
+        "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+        "in_scope": [
+            {
+                "identifier": "https://app.getflywheel.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://app.getflywheel.com",
+                    "description": "This is the primary site for researchers to register and test both the Flywheel App as well as the Flywheel Platform. We will not provide credentials or bypass verification controls (i.e, a researcher will need to either provide a valid phone number or credit card to have a live site), but a researcher may register a demo site that matches the platform's functionality without verification. **Please use your Intigriti credentials to register.** Please note that any issues regarding an individual WordPress installation on the Flywheel platform, outside of plugins owned by WP Engine/Flywheel, will be considered out of scope as we do not monitor or manage customer content. We are, however, very interested in issues that may compromise customer isolation on the platform or cause data to be leaked from either a host or an unrelated customer site.",
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "https://getflywheel.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://getflywheel.com",
+                    "description": "This site is the landing page for Flywheel-branded services. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and chat functionality are out-of-scope - specifically, the Sales Questions functionality or https://getflywheel.com/schedule-a-demo/. No testing should be done against these targets or any 3rd party services. Please do not contact our Support or Sales teams as part of your testing.",
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "https://my.wpengine.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://my.wpengine.com",
+                    "description": "The User Portal for WP Engine. Customers manage their WordPress sites, addons, and billing details through this portal. **No credentials will be provided**. Researchers are free to test functionally that requires authentication with their own accounts. Please note: no reimbursements will be made for money spent to access this part of the application.\n\nResearchers may sign up for a free trial of our Headless Platform which provides full access to the User Portal and WP Engine platform for testing.  The trial signup page can be found at https://wpengine.com/headless-wordpress/ .  Please use your Intigriti researcher email address when signing up.",
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "https://payments.wpengine.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://payments.wpengine.com",
+                    "description": null,
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "https://wpengine.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://wpengine.com",
+                    "description": "This the landing page for the main WP Engine website. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and Live Chat are out-of-scope - specifically, the Sales Questions functionality and https://wpengine.com/contact/. No testing should be done against these targets or any 3rd party services.\n\n**Please Note:** All customer sites on subdomains of wpengine.com, unless explicitly listed as in scope, are out of scope.",
+                    "impact": "Tier 1"
+                }
+            },
+            {
+                "identifier": "*. advancedcustomfields.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*. advancedcustomfields.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*. bettersearchreplace.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*. bettersearchreplace.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.deliciousbrains.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.deliciousbrains.com",
+                    "description": null,
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.localwp.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.localwp.com",
+                    "description": "Local is the #1 local WordPress development tool.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.nitropack.io",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.nitropack.io",
+                    "description": "With NitroPack, you get everything you need for a fast website, in one place. Features like caching, image optimization, and a CDN are ready to go out of the box.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.studiopress.com",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.studiopress.com",
+                    "description": "The studiopress.com, demo.studiopress.com, and my.studiopress.com sites are public facing marketing and WordPress theme e-commerce sites. **No credentials will be provided.** Researchers are free to test functionally that requires authentication with their own accounts.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.wpengine.io",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.wpengine.io",
+                    "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "*.wpesvc.net",
+                "type": "wildcard",
+                "details": {
+                    "type": "wildcard",
+                    "endpoint": "*.wpesvc.net",
+                    "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "WP Engine-developed WordPress Plugins and Themes",
+                "type": "other",
+                "details": {
+                    "type": "other",
+                    "endpoint": "WP Engine-developed WordPress Plugins and Themes",
+                    "description": "We accept any reports of vulnerabilities in plugins or themes managed or developed by WP Engine, with the exception of any application-level vulnerabilities in the Out of Scope section below.  These free versions closely mirror their paid counterparts, so any vulnerabilities discovered should be applicable to both the paid or free plugins.\n\nWe also accept reports for the following plugins:\nAdvanced Custom Fields\nBetter Search Replace \nWP Migrate\nWP Offload Media for Amazon S3, DigitalOcean Spaces, and Google Cloud Storage\nWP Offload SES",
+                    "impact": "Tier 2"
+                }
+            },
+            {
+                "identifier": "https://makeshift.film",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://makeshift.film",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "https://studiopress.blog",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://studiopress.blog",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "https://torquemag.io",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://torquemag.io",
+                    "description": null,
+                    "impact": "Tier 3"
+                }
+            },
+            {
+                "identifier": "https://velocitize.com",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "https://velocitize.com",
+                    "description": "This domain is deprecated and bounties are no longer paid.",
+                    "impact": "No Bounty"
+                }
+            }
+        ],
+        "out_of_scope": [
+            {
+                "identifier": "marketing.nitropack.io",
+                "type": "url",
+                "details": {
+                    "type": "url",
+                    "endpoint": "marketing.nitropack.io",
+                    "description": "This asset is hosted at a third-party vendor and is not eligible for bounties.",
                     "impact": "Out of scope"
                 }
             }

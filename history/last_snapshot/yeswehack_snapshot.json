@@ -1791,6 +1791,286 @@
             }
         ]
     },
+    "fdj-united-online-betting-gaming-bug-bounty-program": {
+        "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
+        "url": null,
+        "in_scope": [
+            {
+                "identifier": "www.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+                "type": "web-application",
+                "details": {
+                    "target": "www.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "fi.unibet.com",
+                "type": "web-application",
+                "details": {
+                    "target": "fi.unibet.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.mariacasino.(com|se|ee|dk)",
+                "type": "web-application",
+                "details": {
+                    "target": "www.mariacasino.(com|se|ee|dk)",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "fi.mariacasino.com",
+                "type": "web-application",
+                "details": {
+                    "target": "fi.mariacasino.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.mariacasino.(com|se|ee|dk)",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.mariacasino.(com|se|ee|dk)",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "int.32red.com",
+                "type": "web-application",
+                "details": {
+                    "target": "int.32red.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.bingo.com",
+                "type": "web-application",
+                "details": {
+                    "target": "www.bingo.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "(se|fi|uk).bingo.com",
+                "type": "web-application",
+                "details": {
+                    "target": "(se|fi|uk).bingo.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.bingo.com",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.bingo.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.ottokasino.com",
+                "type": "web-application",
+                "details": {
+                    "target": "www.ottokasino.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "en.ottokasino.com",
+                "type": "web-application",
+                "details": {
+                    "target": "en.ottokasino.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.ottokasino.com",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.ottokasino.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.ottocasino.se",
+                "type": "web-application",
+                "details": {
+                    "target": "www.ottocasino.se",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.ottocasino.se",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.ottocasino.se",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.kolikkopelit.com",
+                "type": "web-application",
+                "details": {
+                    "target": "www.kolikkopelit.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "en.kolikkopelit.com",
+                "type": "web-application",
+                "details": {
+                    "target": "en.kolikkopelit.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.kolikkopelit.com",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.kolikkopelit.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.storspiller.com",
+                "type": "web-application",
+                "details": {
+                    "target": "www.storspiller.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.storspiller.com",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.storspiller.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.storspelare.se",
+                "type": "web-application",
+                "details": {
+                    "target": "www.storspelare.se",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.storspelare.se",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.storspelare.se",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.casinohuone.com",
+                "type": "web-application",
+                "details": {
+                    "target": "www.casinohuone.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "en.casinohuone.com",
+                "type": "web-application",
+                "details": {
+                    "target": "en.casinohuone.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.casinohuone.com",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.casinohuone.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "www.vladcazino.ro",
+                "type": "web-application",
+                "details": {
+                    "target": "www.vladcazino.ro",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "payment.vladcazino.ro",
+                "type": "web-application",
+                "details": {
+                    "target": "payment.vladcazino.ro",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "https://pci.kindredgroup.com",
+                "type": "web-application",
+                "details": {
+                    "target": "https://pci.kindredgroup.com",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "https://www.32red.com/",
+                "type": "web-application",
+                "details": {
+                    "target": "https://www.32red.com/",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "/blog/ (or translated equivalent) endpoints on our sites",
+                "type": "web-application",
+                "details": {
+                    "target": "/blog/ (or translated equivalent) endpoints on our sites",
+                    "type": "web-application"
+                }
+            },
+            {
+                "identifier": "https://itunes.apple.com/gb/app/unibet-live-sports-betting/id463335337",
+                "type": "mobile-application-ios",
+                "details": {
+                    "target": "https://itunes.apple.com/gb/app/unibet-live-sports-betting/id463335337",
+                    "type": "mobile-application-ios"
+                }
+            },
+            {
+                "identifier": "https://itunes.apple.com/gb/app/unibet-casino-slots-games/id905382680",
+                "type": "mobile-application-ios",
+                "details": {
+                    "target": "https://itunes.apple.com/gb/app/unibet-casino-slots-games/id905382680",
+                    "type": "mobile-application-ios"
+                }
+            },
+            {
+                "identifier": "https://cdn.unicdn.net/apk/UnibetCasino.apk",
+                "type": "mobile-application-android",
+                "details": {
+                    "target": "https://cdn.unicdn.net/apk/UnibetCasino.apk",
+                    "type": "mobile-application-android"
+                }
+            }
+        ],
+        "out_of_scope": [
+            {
+                "identifier": "All domains or subdomains not listed in the above list of 'Scopes' should be considered to be out of scope",
+                "type": "other",
+                "details": {
+                    "target": "All domains or subdomains not listed in the above list of 'Scopes' should be considered to be out of scope",
+                    "type": "other"
+                }
+            }
+        ]
+    },
     "grw-trading-fze-bug-bounty-program": {
         "name": "GRW Trading FZE - Open Bug Bounty Program",
         "url": null,
