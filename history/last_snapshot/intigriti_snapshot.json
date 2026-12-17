@@ -6690,53 +6690,6 @@
             }
         ]
     },
-    "fing_0bcc2455-bd63-490b-b725-890a93a1c678": {
-        "name": "Fing Bug Bounty Program",
-        "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-        "in_scope": [
-            {
-                "identifier": "service.fing.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "service.fing.com",
-                    "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
-                    "impact": "Tier 2"
-                }
-            },
-            {
-                "identifier": "app.fing.com",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "app.fing.com",
-                    "description": "The Fing web application that gives you an overview of all monitored networks",
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "Fing desktop",
-                "type": "url",
-                "details": {
-                    "type": "url",
-                    "endpoint": "Fing desktop",
-                    "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
-                    "impact": "Tier 3"
-                }
-            },
-            {
-                "identifier": "www.fing.com*",
-                "type": "wildcard",
-                "details": {
-                    "type": "wildcard",
-                    "endpoint": "www.fing.com*",
-                    "description": "Always use \"intigriti.me\" address for any web form",
-                    "impact": "No Bounty"
-                }
-            }
-        ],
-        "out_of_scope": []
-    },
     "fluvius_523f9195-ff18-4855-8b31-406b2c87e609": {
         "name": "Fluvius",
         "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail",
