@@ -10719,16 +10719,6 @@
         "url": "https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail",
         "in_scope": [
             {
-                "identifier": "https://github.com/buildonspark/spark",
-                "type": null,
-                "details": {
-                    "type": null,
-                    "endpoint": "https://github.com/buildonspark/spark",
-                    "description": null,
-                    "impact": "Tier 1"
-                }
-            },
-            {
                 "identifier": "https://app.uma.money",
                 "type": "url",
                 "details": {

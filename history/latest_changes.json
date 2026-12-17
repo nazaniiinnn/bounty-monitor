@@ -12,7 +12,30 @@
     "intigriti": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": []
+        "modified_programs": [
+            {
+                "id": "lightsparkpublicbugbounty_c7b0edf5-6702-4c91-923b-d36e4518c9f1",
+                "name": "Lightspark Public Bug Bounty",
+                "changes": {
+                    "in_scope": {
+                        "added": [],
+                        "removed": [
+                            {
+                                "identifier": "https://github.com/buildonspark/spark",
+                                "type": null,
+                                "details": {
+                                    "type": null,
+                                    "endpoint": "https://github.com/buildonspark/spark",
+                                    "description": null,
+                                    "impact": "Tier 1"
+                                }
+                            }
+                        ],
+                        "modified": []
+                    }
+                }
+            }
+        ]
     },
     "yeswehack": {
         "added_programs": [],
