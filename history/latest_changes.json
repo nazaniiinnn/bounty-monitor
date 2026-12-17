@@ -2,40 +2,325 @@
     "hackerone": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": [
-            {
-                "id": "kayak",
-                "name": "KAYAK",
-                "changes": {
-                    "out_of_scope": {
-                        "added": [
-                            {
-                                "identifier": "kayak.com/trips/ical/*",
-                                "type": "WILDCARD",
-                                "details": {
-                                    "asset_identifier": "kayak.com/trips/ical/*",
-                                    "asset_type": "WILDCARD",
-                                    "availability_requirement": null,
-                                    "confidentiality_requirement": null,
-                                    "eligible_for_bounty": false,
-                                    "eligible_for_submission": false,
-                                    "instruction": "We know about the following behaviour of Trips calendar feed URLs (`/trips/ical/*`) on all KAYAK brands and are working on a fix. Until we remove this notice, **reports that only show these behaviours will be closed as Invalid (Not Applicable)**. They are not eligible for a bounty and will not be counted as duplicates:\n\n- A calendar feed URL or token you got legitimately can read the same owner's other trips, or their account-wide feed. Legitimate ways to get one include: being, or having been, a collaborator; viewing a trip shared by link; or receiving a calendar link from the owner.\n- A calendar feed URL keeps working after the owner unshares the trip, removes or downgrades a collaborator, or turns off link sharing.\n- Calendar feed tokens are tied to the account rather than to one trip or one person, or are shared between the per-trip and account-wide feeds.\n- Information that is only useful for these behaviours, such as an owner ID or trip ID prefix seen on a trip page or in an API response you have access to, or the content of the calendar feed.\n\nPlease read this section before submitting a Trips calendar finding. Reports that describe the behaviours above under a different name, on a different brand or domain, or with a different setup, will also be closed as Invalid.\n\n### Still in scope and eligible for a bounty\n\n- Getting a calendar feed URL or token for a trip or account you have **never** had any access to (no share, no public link, no calendar link from the owner), for example by predicting or deriving tokens, or by getting another user's token through some other bug.\n- Any way to **change** trip data, gain editor or owner rights, take over a trip's ownership, or take over an account, whether or not it involves calendar feeds.\n- Access to trips or bookings outside the Trips calendar feeds, such as Trips APIs, share links, ownership transfer, or booking data.\n- Any of the excluded behaviours combined with a separate new bug that gives significantly more impact. Please explain clearly what is new.\n\nIf you think your finding is a new attack and not covered by this exclusion, explain why in the first paragraph of your report. We review every report, and will reward reports that show a new attack.\n\nWe will remove this notice when the fix is released, and we welcome retests after that.\n",
-                                    "integrity_requirement": null,
-                                    "max_severity": "none"
-                                }
-                            }
-                        ],
-                        "removed": [],
-                        "modified": []
-                    }
-                }
-            }
-        ]
+        "modified_programs": []
     },
     "bugcrowd": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": []
+        "modified_programs": [
+            {
+                "id": "bugcrowd_164_https://bugcrowd.com/engagements/monash-mbb",
+                "name": "Monash University Bug Bounty",
+                "changes": {
+                    "in_scope": {
+                        "added": [
+                            {
+                                "identifier": "https://bdr.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://bdr.registry.org.au/",
+                                    "uri": "https://bdr.registry.org.au/",
+                                    "name": "bdr.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://lupus.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://lupus.registry.org.au/",
+                                    "uri": "https://lupus.registry.org.au/",
+                                    "name": "lupus.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://sftp.helix.monash.edu/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://sftp.helix.monash.edu/",
+                                    "uri": "https://sftp.helix.monash.edu/",
+                                    "name": "sftp.helix.monash.edu",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://helix.monash.edu",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://helix.monash.edu",
+                                    "uri": "https://helix.monash.edu",
+                                    "name": "helix.monash.edu",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://atr.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://atr.org.au",
+                                    "uri": "https://atr.org.au",
+                                    "name": "atr.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://mrdr.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://mrdr.org.au/",
+                                    "uri": "https://mrdr.org.au/",
+                                    "name": "mrdr.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://bsr.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://bsr.registry.org.au/",
+                                    "uri": "https://bsr.registry.org.au/",
+                                    "name": "bsr.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://merrc.registry.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://merrc.registry.org.au",
+                                    "uri": "https://merrc.registry.org.au",
+                                    "name": "merrc.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://bi-nbr.registry.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://bi-nbr.registry.org.au",
+                                    "uri": "https://bi-nbr.registry.org.au",
+                                    "name": "bi-nbr.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://spleen.registry.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://spleen.registry.org.au",
+                                    "uri": "https://spleen.registry.org.au",
+                                    "name": "spleen.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://redcap.erc.monash.edu/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://redcap.erc.monash.edu/",
+                                    "uri": "https://redcap.erc.monash.edu/",
+                                    "name": "redcap.erc.monash.edu",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://data.aspree.org/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://data.aspree.org/",
+                                    "uri": "https://data.aspree.org/",
+                                    "name": "data.aspree.org",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://alsop.aspree.org",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://alsop.aspree.org",
+                                    "uri": "https://alsop.aspree.org",
+                                    "name": "alsop.aspree.org",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://vlcr.registry.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://vlcr.registry.org.au",
+                                    "uri": "https://vlcr.registry.org.au",
+                                    "name": "vlcr.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://vcor.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://vcor.registry.org.au/",
+                                    "uri": "https://vcor.registry.org.au/",
+                                    "name": "vcor.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://mrdrapac.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://mrdrapac.registry.org.au/",
+                                    "uri": "https://mrdrapac.registry.org.au/",
+                                    "name": "mrdrapac.registry.org.au",
+                                    "ipAddress": null
+                                }
+                            },
+                            {
+                                "identifier": "https://bcca.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://bcca.registry.org.au/",
+                                    "uri": "https://bcca.registry.org.au/",
+                                    "name": "bcca.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://adore.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://adore.org.au",
+                                    "uri": "https://adore.org.au",
+                                    "name": "adore.org.au",
+                                    "ipAddress": null
+                                }
+                            },
+                            {
+                                "identifier": "https://anzscts.registry.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://anzscts.registry.org.au/",
+                                    "uri": "https://anzscts.registry.org.au/",
+                                    "name": "anzscts.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://ams.aspree.org/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://ams.aspree.org/",
+                                    "uri": "https://ams.aspree.org/",
+                                    "name": "ams.aspree.org",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://eac.aspree.org/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://eac.aspree.org/",
+                                    "uri": "https://eac.aspree.org/",
+                                    "name": "eac.aspree.org",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://staree.trial.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://staree.trial.org.au",
+                                    "uri": "https://staree.trial.org.au",
+                                    "name": "staree.trial.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://vstorm.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://vstorm.org.au/",
+                                    "uri": "https://vstorm.org.au/",
+                                    "name": "vstorm.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://nait.registry.org.au",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://nait.registry.org.au",
+                                    "uri": "https://nait.registry.org.au",
+                                    "name": "nait.registry.org.au",
+                                    "ipAddress": ""
+                                }
+                            },
+                            {
+                                "identifier": "https://crcaudit.org.au/",
+                                "type": "website",
+                                "details": {
+                                    "type": "website",
+                                    "target": "https://crcaudit.org.au/",
+                                    "uri": "https://crcaudit.org.au/",
+                                    "name": "crcaudit.org.au",
+                                    "ipAddress": ""
+                                }
+                            }
+                        ],
+                        "removed": [],
+                        "modified": [
+                            {
+                                "old": {
+                                    "identifier": "https://formative.eassessment.monash.edu/",
+                                    "type": "website",
+                                    "details": {
+                                        "type": "website",
+                                        "target": "https://formative.eassessment.monash.edu/",
+                                        "uri": "https://formative.eassessment.monash.edu/",
+                                        "name": "formative.eassessment.monas.edu",
+                                        "ipAddress": ""
+                                    }
+                                },
+                                "new": {
+                                    "identifier": "https://formative.eassessment.monash.edu/",
+                                    "type": "website",
+                                    "details": {
+                                        "type": "website",
+                                        "target": "https://formative.eassessment.monash.edu/",
+                                        "uri": "https://formative.eassessment.monash.edu/",
+                                        "name": "formative.eassessment.monash.edu",
+                                        "ipAddress": null
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
     },
     "intigriti": {
         "added_programs": [],
