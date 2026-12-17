@@ -2,7 +2,35 @@
     "hackerone": {
         "added_programs": [],
         "removed_programs": [],
-        "modified_programs": []
+        "modified_programs": [
+            {
+                "id": "kayak",
+                "name": "KAYAK",
+                "changes": {
+                    "out_of_scope": {
+                        "added": [
+                            {
+                                "identifier": "kayak.com/trips/ical/*",
+                                "type": "WILDCARD",
+                                "details": {
+                                    "asset_identifier": "kayak.com/trips/ical/*",
+                                    "asset_type": "WILDCARD",
+                                    "availability_requirement": null,
+                                    "confidentiality_requirement": null,
+                                    "eligible_for_bounty": false,
+                                    "eligible_for_submission": false,
+                                    "instruction": "We know about the following behaviour of Trips calendar feed URLs (`/trips/ical/*`) on all KAYAK brands and are working on a fix. Until we remove this notice, **reports that only show these behaviours will be closed as Invalid (Not Applicable)**. They are not eligible for a bounty and will not be counted as duplicates:\n\n- A calendar feed URL or token you got legitimately can read the same owner's other trips, or their account-wide feed. Legitimate ways to get one include: being, or having been, a collaborator; viewing a trip shared by link; or receiving a calendar link from the owner.\n- A calendar feed URL keeps working after the owner unshares the trip, removes or downgrades a collaborator, or turns off link sharing.\n- Calendar feed tokens are tied to the account rather than to one trip or one person, or are shared between the per-trip and account-wide feeds.\n- Information that is only useful for these behaviours, such as an owner ID or trip ID prefix seen on a trip page or in an API response you have access to, or the content of the calendar feed.\n\nPlease read this section before submitting a Trips calendar finding. Reports that describe the behaviours above under a different name, on a different brand or domain, or with a different setup, will also be closed as Invalid.\n\n### Still in scope and eligible for a bounty\n\n- Getting a calendar feed URL or token for a trip or account you have **never** had any access to (no share, no public link, no calendar link from the owner), for example by predicting or deriving tokens, or by getting another user's token through some other bug.\n- Any way to **change** trip data, gain editor or owner rights, take over a trip's ownership, or take over an account, whether or not it involves calendar feeds.\n- Access to trips or bookings outside the Trips calendar feeds, such as Trips APIs, share links, ownership transfer, or booking data.\n- Any of the excluded behaviours combined with a separate new bug that gives significantly more impact. Please explain clearly what is new.\n\nIf you think your finding is a new attack and not covered by this exclusion, explain why in the first paragraph of your report. We review every report, and will reward reports that show a new attack.\n\nWe will remove this notice when the fix is released, and we welcome retests after that.\n",
+                                    "integrity_requirement": null,
+                                    "max_severity": "none"
+                                }
+                            }
+                        ],
+                        "removed": [],
+                        "modified": []
+                    }
+                }
+            }
+        ]
     },
     "bugcrowd": {
         "added_programs": [],
@@ -11,58 +39,7 @@
     },
     "intigriti": {
         "added_programs": [],
-        "removed_programs": [
-            {
-                "id": "fing_0bcc2455-bd63-490b-b725-890a93a1c678",
-                "program": {
-                    "name": "Fing Bug Bounty Program",
-                    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-                    "in_scope": [
-                        {
-                            "identifier": "service.fing.com",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "service.fing.com",
-                                "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
-                                "impact": "Tier 2"
-                            }
-                        },
-                        {
-                            "identifier": "app.fing.com",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "app.fing.com",
-                                "description": "The Fing web application that gives you an overview of all monitored networks",
-                                "impact": "Tier 3"
-                            }
-                        },
-                        {
-                            "identifier": "Fing desktop",
-                            "type": "url",
-                            "details": {
-                                "type": "url",
-                                "endpoint": "Fing desktop",
-                                "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
-                                "impact": "Tier 3"
-                            }
-                        },
-                        {
-                            "identifier": "www.fing.com*",
-                            "type": "wildcard",
-                            "details": {
-                                "type": "wildcard",
-                                "endpoint": "www.fing.com*",
-                                "description": "Always use \"intigriti.me\" address for any web form",
-                                "impact": "No Bounty"
-                            }
-                        }
-                    ],
-                    "out_of_scope": []
-                }
-            }
-        ],
+        "removed_programs": [],
         "modified_programs": []
     },
     "yeswehack": {
